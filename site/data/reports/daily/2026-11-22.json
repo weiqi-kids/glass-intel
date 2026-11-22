@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-22",
+  "generated_at": "2026-11-22T16:05:28.885665Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-11-22-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Blown-in Insulation Market To 2035: Retrofit Demand and Energy Codes Drive Growth - News and Statistics - IndexBox",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWhTdUxnekFwVy1lSTNqWlE0enNrUVNGNzhJM1d6WTVWbmZCZzdjU0Q1Nm5uWG9Nc2FkQUZhbTlaaEoyN3c3UzZUSlE2bXc3dTM1N3hPcTE2bFU0UHk5ZjVLU1hneUYwdDFVMjFMZll5eXNsTmhNbHloRzFsUGhUV1d4b0NlSjZPOERhRXVVWURWc3NxbVY0VkFmUERvd2x6Rk5JeVZNYnpRc2ZvQmVMTzZTbHNEbTVzZHlz?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "first_solar-2026-11-22-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "First Solar Stock Faces Trade Policy Questions After Congressional Testimony and Lawsuits - Simply Wall St",
+      "companies": [
+        "first_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVmQ2QmxDY0liTG5RczVMWEk4WkUtdkJsMTdoTEJoVUVaTFFKcHVQZFFtZFR4cVR4VWlseEFnaDJpVmFUWDlGb3RwRmJaLVNLX2ZLeFBXY1RUU2t4bTVLVkxmcEV2OGVTSS1ZSFNjZWhlTkJtbWlOMzVaOEZvZnVxckVLWllyV3AwRFFjU3JXc3N5ek9rZ0NKUzJhR3dwa0ZPYlNUdEpOakFWQUl2NTFuZDFtdlA5cjdZZVJnNlNVb296VTlDbnk5R19WLXdFVlRhaWfSAdcBQVVfeXFMUHAwZ2FKRGFVVUppcFotVXBHZ0Z2MnJLb25VaDdvcXpYZEVxX0NVelNGUExBRC11YXpuZDZ1QWdRN3NqeER0WklJbmpTNDhjbzlCWVZVc29jMkRPNllqOWlQaTVjUzMwcFBtV2taalZwNWs5bm00OWpEb2IxQ29CSktUZkNnQXFERlBsXzRGMDI0Q2stcU94Q3I5UzJucFpVTnF0cDNfZWZ0Rnd1Nk54ZnZiZDZKdU1zMXJmN3dBaWVCTnlCdHQ3cFlNN1lHNmdWYk03LTgwREU?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.25,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "first_solar",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "inventory",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 401,
+    "dup_title": 155,
+    "too_old": 196,
+    "gate1_blocked": 29,
+    "gate2_blocked": 16,
+    "passed": 5,
+    "pass_rate": "2.0%",
+    "gate2_block_rate": "6.5%",
+    "gate2_samples": [
+      "Tata Chemicals shares rise 8% as RBI tells Tata Sons to comply with listing rule: Here's why - Money",
+      "𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐞𝐧𝐠𝐚𝐠𝐢𝐧𝐠 𝐓𝐚𝐭𝐚 𝐂𝐡𝐞𝐦𝐢𝐜𝐚𝐥𝐬 𝐧𝐞𝐰 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐨𝐯𝐞𝐫 𝐩𝐞𝐧𝐝𝐢𝐧𝐠 𝐨𝐛𝐥𝐢𝐠𝐚𝐭𝐢𝐨𝐧𝐬 The government has reaffi",
+      "Tata Group shares rise as RBI reiterates Tata Sons listing requirement; Tata Chemicals gains up to 6",
+      "Nippon Sheet Glass Co Ltd (NI9.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Nippon Sheet Glass : Joint Exhibit at IPF Japan 2026 (International Plastic Fair) - www.marketscreen"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為First Solar相關動態：「Blown-in Insulation Market To 2035: Retrofit Demand and E...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Blown-in Insulation Market To 2035: Retrofit Demand and Energy Codes Drive Gr...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "First Solar Stock Faces Trade Policy Questions After Congressional Testimony ...（財報、庫存）",
+        "level": "yellow"
+      },
+      {
+        "text": "庫存話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 401,
+  "dup_title": 155,
+  "no_date": 0,
+  "too_old": 196,
+  "gate1_fail": 29,
+  "gate2_fail": 16,
+  "passed": 5,
+  "gate2_samples": [
+    "Tata Chemicals shares rise 8% as RBI tells Tata Sons to comply with listing rule: Here's why - Money",
+    "𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐞𝐧𝐠𝐚𝐠𝐢𝐧𝐠 𝐓𝐚𝐭𝐚 𝐂𝐡𝐞𝐦𝐢𝐜𝐚𝐥𝐬 𝐧𝐞𝐰 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐨𝐯𝐞𝐫 𝐩𝐞𝐧𝐝𝐢𝐧𝐠 𝐨𝐛𝐥𝐢𝐠𝐚𝐭𝐢𝐨𝐧𝐬 The government has reaffi",
+    "Tata Group shares rise as RBI reiterates Tata Sons listing requirement; Tata Chemicals gains up to 6",
+    "Nippon Sheet Glass Co Ltd (NI9.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Nippon Sheet Glass : Joint Exhibit at IPF Japan 2026 (International Plastic Fair) - www.marketscreen"
+  ]
+}
