@@ -1,0 +1,16 @@
+{
+  "total_raw": 406,
+  "dup_title": 156,
+  "no_date": 0,
+  "too_old": 186,
+  "gate1_fail": 28,
+  "gate2_fail": 16,
+  "passed": 20,
+  "gate2_samples": [
+    "Tata Chemicals shares rise 8% as RBI tells Tata Sons to comply with listing rule: Here's why - Money",
+    "Army Veteran With Dementia Gets a New Roof Free Through Owens Corning Program for 100% Disabled Vets",
+    "Nippon Sheet Glass Co Ltd (NI9.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Nippon Sheet Glass : Joint Exhibit at IPF Japan 2026 (International Plastic Fair) - www.marketscreen",
+    "Xinyi Solar Holdings Ltd (13X0.MU) Seasonal returns chart - Yahoo Finance Australia"
+  ]
+}
