@@ -1,0 +1,201 @@
+{
+  "date": "2026-11-25",
+  "generated_at": "2026-11-25T18:33:05.359606Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-11-25-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Research shows solar module ETFE frontsheets suffer higher soiling losses than glass - pv magazine Global",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdVFnZHo0WTBWbVVBdU9yNVlTNHVmVjJsV2tvUWpmLUNQYktKUTRraE1pTHpvZnZzMTBMNENIX3NlbE1ONzd1cUNNb29Ra0p2WVJaYU5iNlg4bXViU1RqQ1psR3lTOWU3UVI5dEdVQXliTThIUTZFa21HZGlKcnlsNFluOW5pSmhURUpNUjQyTkNxUWJHX1dxOEhyWHhYOG5ZRVVIYXBFT1FkV1VzSllIblBaOFFKZ2thUzBNTC1BUXExYjdKNHdWUHFZa0dEejZRbzR4cFlyaXpvTWVJNm5Ca2xR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tata_chemicals-2026-11-25-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tata Chemicals names new CEO amid push to reopen plant - Business Daily",
+      "companies": [
+        "tata_chemicals"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRTJvNUhCUE0yQmtYY1drNGlZaHZ2cjB5aExEOW1JZ2NTZjkzeHk0ZFdvdUFuQVlqbGdfLXlsT2JaQ0NudDVzRXk2SDhLdmJpeGFSUW9FRk9OXzhsRXZVcGU2MmtlV19PSHBmSUJIemo1UHpfQ2lyY29uVHRUTXpueEZwdFlMenVkT0RBU084OTN4T0tid2VQalQ5d29VbWpoZGRCZ1BVbnBSV2dtYzVuMGxjY2w0R25uMkp6ZWpR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "saint_gobain-2026-11-25-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Air Liquide Egypt strengthens footprint in Sokhna Industrial Basin with official start of supply to Saint-Gobain’s Glass Plants in Egypt under long-term agreement - Egypt Today",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0NFMDQ5WDZBcTRyR1VoeGJvWWFfUUczcUx6ZWlEc0FIT245Y3hOcnoxNnA2bl9RakZlNnk5eEpJNEhmZnJtQ2RxZl9hNFo1UXI0OENWRy1jSlRYR3U4cXFTRWNXMGN2aFcwSVhSZlFLQmRFSkhxeDNWVFRESzRoaDY2TXBaSE1MU0NEVHRZck9ERmlTclEzQmZZMjMxUWZJNVF0QzlFY2lqMS1EcWJlbG12WFZLZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-11-25-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Glass Working Machinery Market To 2035: Energy-Efficient Construction Supports Growth - News and Statistics - IndexBox",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "construction_activity"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc0Z2ek1SUmtCeE11dFd1cjBZUHJTYnR1LUZBYkJFSFhaOGowRS1ja2stazZfNklYemRwNEowdlNxVDZ3Qjh2eG9RZzRWSmZCNmFpc3llbndGVDR5Zklkc3FXRGZ6dnpUSmVpQU5qV0oyX3VsaElGd1FzVjFBb3Zrc3pxVTdtU09oMFFod3R6WGdaRG8xWC0xVDdnMUVyYW1DSm1wbFRSbWxqcjJzRk13TXBwa3ByemJLQkhJWA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-11-25-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "NY AG extends workers’ comp deadline in $1.4M construction firm settlement",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "construction_activity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.constructiondive.com/news/ny-ag-workers-comp-deadline-construction-settlement/875765/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.33,
+      "sentiment_7d_avg": null
+    },
+    "construction_activity": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "tata_chemicals",
+        "count": 1
+      },
+      {
+        "id": "saint_gobain",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "construction_activity",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 432,
+    "dup_title": 194,
+    "too_old": 181,
+    "gate1_blocked": 25,
+    "gate2_blocked": 19,
+    "passed": 13,
+    "pass_rate": "5.5%",
+    "gate2_block_rate": "8.0%",
+    "gate2_samples": [
+      "𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐞𝐧𝐠𝐚𝐠𝐢𝐧𝐠 𝐓𝐚𝐭𝐚 𝐂𝐡𝐞𝐦𝐢𝐜𝐚𝐥𝐬 𝐧𝐞𝐰 𝐦𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐨𝐯𝐞𝐫 𝐩𝐞𝐧𝐝𝐢𝐧𝐠 𝐨𝐛𝐥𝐢𝐠𝐚𝐭𝐢𝐨𝐧𝐬 The government has reaffi",
+      "Nippon Sheet Glass Co Ltd (NI9.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Nippon Sheet Glass : Joint Exhibit at IPF Japan 2026 (International Plastic Fair) - www.marketscreen",
+      "Xinyi Solar Holdings Limited (XNYIF) Seasonal returns chart - Yahoo Finance UK",
+      "Xinyi Solar Holdings Ltd (13X0.MU) Seasonal returns chart - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為塔塔化工、聖戈班相關動態：「Research shows solar module ETFE frontsheets suffer highe...」。主要關注主題為財報、建築活動，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Research shows solar module ETFE frontsheets suffer higher soiling losses tha...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Tata Chemicals names new CEO amid push to reopen plant - Business Daily（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
