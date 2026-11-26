@@ -1,0 +1,241 @@
+{
+  "date": "2026-11-26",
+  "generated_at": "2026-11-26T18:16:23.511154Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "corning-2026-11-26-002",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Owens Corning (NYSE:OC) Share Price Breaks Above Fifty Day Moving Average - Here's Why - MarketBeat",
+      "companies": [
+        "corning",
+        "owens_corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUnBHUmhwY1NwRjRSSURtT1pFZDJWQThSOTZKZV8tVEFibkNXRTBhSDNyZEhROVJpdXluV21nQ2tjT01kQ1RHZUpuU0NsdmJmSjJYUE0xR1FFZ1NQc3g1S1FCbWZISDFpVlpSdTRaUlFaRE01dDNBTEFmYk9VN01wQm84dVdXZzRJNVRXQUhreVdxTUVsekpydU0zYUprTGxsM09SbE9pbFJYOWJTZlJtMDczN1FzYzJpcmQ1Q0huc283LVZMd3REMi02OEZJcGxERHlqbjRxQVI?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-26-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Blind veteran gifted new roof for Pittsgrove home - Burlington County Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdlZMb1g3MlZpcHJ3d1A3LUpMWUkwVzM5dTZucDRvM3BpNnprQWtKMHJlZzM0WnVJMkhXWGowSm90SVA0TEk1czI2OFZ1ckFteTZsSEw2M1dOSVdFWWo2UUtuQ3BmcG9DdVBGb0NVcDNzMmpEVHpkdGZmWnRvUl9kbFQwMGx2dzVCazc3bVBmX0RBLXBSU2FOZzF3ZG1TSTdZOWk4STV5MzhNbWRwZ1FYQlVRLXo4bW9Qem41ZnRONmxoS1NZU3NOU3hRdDhLUlk1anM0LXZwUEJZY3hQQzVqS2o4ZmllV21lUWd0M0g4RlhzVWpIQm43RlNoblJGbTRDUDZBNzlBMUNEdHR1bWIxOWo1ZzQ2WFZNSk9Z?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "longi-2026-11-26-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "LONGi Green Energy Forecasts 1.2 Billion Yuan in 2027 Related-Party Transactions - www.marketscreener.com",
+      "companies": [
+        "longi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "guidance"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVc4N0pzNURBcW5jTUkwY0xFQmk2cWRnMjlLbU5qcTlMNXd3S1E2V0JaUHQtaXdpX01SMGZ3Q19JNUdKb1pPSUhuMTZzeTNmZlRKb1hjNVdZRmlpT2JNVHlmbElIdXFfVkVGVF9GT3k3WkpzUkxQcVV0elFaSDFESVBfWW1uMkg4OVdXS2NobkhEdWVUeXZxNjdqY0k3bHV3Wlh3aDBxQkJhVUNLdnJSZUJsaFNyRHlMZURDa1dscUJyYjRWWUwwOGV2emlpUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "first_solar-2026-11-26-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "First Solar Price, FSLRC Price, Live Charts, and Marketcap - Coinbase Brazil - Coinbase",
+      "companies": [
+        "first_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3R0RkNwa0tQRkk3dmdJM3U2bTZJdXNlSEl1Q2Nmbm50a3AxYUN4YXJvcHdnR3RqREtXV3JrR29Mcm9oaXpyS0JNaE1nb293dDVqakk4a0thNTc0Z1pPMndXQXdkZTdPY3QyRFkwY3NFVEgwUm9mOVFMelNpZFlzM2VabmUxSWRzYXRJR3BkZ1MtZzQyQlpFMmFwR2piZ2dCOXc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "first_solar-2026-11-26-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "How Is First Solar (NASDAQ:FSLR) Reshaping American Solar Manufacturing? - Kalkine Media",
+      "companies": [
+        "first_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQU1DcEFRNWZ1dnM5NWhhaUlQRk9uTDRmd2N6cTBNbDV3MUtBUjE2NDExZ1ZXLTAyWkdBRVVhenZQaEFUaXNJRUdjUFA0YzVoV09BVncxQ2s3Rm9wclVhYVNDT1hKR0R1eDl3cU5FMHFjU1NrMGJFT015d20zX2c1ZTVJM19pZFNtSjNyRXdQa1EtQVg5NkJ5M2pDNWNBQVc3ZVd5SGlkN2VVc0s1RDVn?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 8,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "first_solar",
+        "count": 2
+      },
+      {
+        "id": "corning",
+        "count": 1
+      },
+      {
+        "id": "owens_corning",
+        "count": 1
+      },
+      {
+        "id": "taiwan_glass",
+        "count": 1
+      },
+      {
+        "id": "longi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 7
+      },
+      {
+        "id": "inventory",
+        "count": 1
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 292,
+    "dup_title": 103,
+    "too_old": 142,
+    "gate1_blocked": 27,
+    "gate2_blocked": 7,
+    "passed": 13,
+    "pass_rate": "6.9%",
+    "gate2_block_rate": "3.7%",
+    "gate2_samples": [
+      "AGC Inc (SHJ.MU) Seasonal returns chart - Yahoo Finance Australia",
+      "Nippon Sheet Glass : Joint Exhibit at IPF Japan 2026 (International Plastic Fair) - www.marketscreen",
+      "Xinyi Solar Holdings Limited (XNYIF) Seasonal returns chart - Yahoo Finance UK",
+      "Xinyi Solar Holdings Ltd (13X0.MU) Seasonal returns chart - Yahoo Finance Australia",
+      "Aluminosilicate Glass Market Key Companies: Corning, AGC, Nippon Electric Glass, Schott - openPR.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為First Solar、康寧、Owens Corning相關動態：「Owens Corning (NYSE:OC) Share Price Breaks Above Fifty Da...」。主要關注主題為財報、庫存、展望，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Owens Corning (NYSE:OC) Share Price Breaks Above Fifty Day Moving Average - H...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Blind veteran gifted new roof for Pittsgrove home - Burlington County Times（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "庫存話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 292,
+  "dup_title": 103,
+  "no_date": 0,
+  "too_old": 142,
+  "gate1_fail": 27,
+  "gate2_fail": 7,
+  "passed": 13,
+  "gate2_samples": [
+    "AGC Inc (SHJ.MU) Seasonal returns chart - Yahoo Finance Australia",
+    "Nippon Sheet Glass : Joint Exhibit at IPF Japan 2026 (International Plastic Fair) - www.marketscreen",
+    "Xinyi Solar Holdings Limited (XNYIF) Seasonal returns chart - Yahoo Finance UK",
+    "Xinyi Solar Holdings Ltd (13X0.MU) Seasonal returns chart - Yahoo Finance Australia",
+    "Aluminosilicate Glass Market Key Companies: Corning, AGC, Nippon Electric Glass, Schott - openPR.com"
+  ]
+}

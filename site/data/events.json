@@ -1,5 +1,161 @@
 [
   {
+    "id": "unknown-2026-11-26-001",
+    "date": "2026-11-26",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Blind veteran gifted new roof for Pittsgrove home - Burlington County Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxNdlZMb1g3MlZpcHJ3d1A3LUpMWUkwVzM5dTZucDRvM3BpNnprQWtKMHJlZzM0WnVJMkhXWGowSm90SVA0TEk1czI2OFZ1ckFteTZsSEw2M1dOSVdFWWo2UUtuQ3BmcG9DdVBGb0NVcD",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdlZMb1g3MlZpcHJ3d1A3LUpMWUkwVzM5dTZucDRvM3BpNnprQWtKMHJlZzM0WnVJMkhXWGowSm90SVA0TEk1czI2OFZ1ckFteTZsSEw2M1dOSVdFWWo2UUtuQ3BmcG9DdVBGb0NVcDNzMmpEVHpkdGZmWnRvUl9kbFQwMGx2dzVCazc3bVBmX0RBLXBSU2FOZzF3ZG1TSTdZOWk4STV5MzhNbWRwZ1FYQlVRLXo4bW9Qem41ZnRONmxoS1NZU3NOU3hRdDhLUlk1anM0LXZwUEJZY3hQQzVqS2o4ZmllV21lUWd0M0g4RlhzVWpIQm43RlNoblJGbTRDUDZBNzlBMUNEdHR1bWIxOWo1ZzQ2WFZNSk9Z?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-11-26-002",
+    "date": "2026-11-26",
+    "companies": [
+      "corning",
+      "owens_corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (NYSE:OC) Share Price Breaks Above Fifty Day Moving Average - Here's Why - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUnBHUmhwY1NwRjRSSURtT1pFZDJWQThSOTZKZV8tVEFibkNXRTBhSDNyZEhROVJpdXluV21nQ2tjT01kQ1RHZUpuU0NsdmJmSjJYUE0xR1FFZ1NQc3g1S1FCbWZISDFpVlpSdTRaUl",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUnBHUmhwY1NwRjRSSURtT1pFZDJWQThSOTZKZV8tVEFibkNXRTBhSDNyZEhROVJpdXluV21nQ2tjT01kQ1RHZUpuU0NsdmJmSjJYUE0xR1FFZ1NQc3g1S1FCbWZISDFpVlpSdTRaUlFaRE01dDNBTEFmYk9VN01wQm84dVdXZzRJNVRXQUhreVdxTUVsekpydU0zYUprTGxsM09SbE9pbFJYOWJTZlJtMDczN1FzYzJpcmQ1Q0huc283LVZMd3REMi02OEZJcGxERHlqbjRxQVI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "taiwan_glass-2026-11-26-003",
+    "date": "2026-11-26",
+    "companies": [
+      "taiwan_glass"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan Stocks Rebound 956 Points, but Foreign Investors Still Pull NT$49.18 Billion; Taiwan Glass Hit with 81,000-Share Selloff as Active ETFs Become the Buying Focus - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5FVDl3T2FDRHJydTduLXktSU0zNENXUV96YmpLT29pcWpEMS1zMkJ1eEtVTGh6RHNURlVSUmN3RmdnRXIwOUN5cUd2N1JuamVCem1nVF9Cd0RvaC1CTlpIMkJJS3JPWEdpZ1l5bkJYbF",
+    "sources": [
+      {
+        "name": "taiwan_glass",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FVDl3T2FDRHJydTduLXktSU0zNENXUV96YmpLT29pcWpEMS1zMkJ1eEtVTGh6RHNURlVSUmN3RmdnRXIwOUN5cUd2N1JuamVCem1nVF9Cd0RvaC1CTlpIMkJJS3JPWEdpZ1l5bkJYbFpMclROWEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-11-26-004",
+    "date": "2026-11-26",
+    "companies": [
+      "longi"
+    ],
+    "topics": [
+      "earnings",
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "LONGi Green Energy Forecasts 1.2 Billion Yuan in 2027 Related-Party Transactions - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVc4N0pzNURBcW5jTUkwY0xFQmk2cWRnMjlLbU5qcTlMNXd3S1E2V0JaUHQtaXdpX01SMGZ3Q19JNUdKb1pPSUhuMTZzeTNmZlRKb1hjNVdZRmlpT2JNVHlmbElIdXFfVkVGVF9GT3",
+    "sources": [
+      {
+        "name": "longi",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVc4N0pzNURBcW5jTUkwY0xFQmk2cWRnMjlLbU5qcTlMNXd3S1E2V0JaUHQtaXdpX01SMGZ3Q19JNUdKb1pPSUhuMTZzeTNmZlRKb1hjNVdZRmlpT2JNVHlmbElIdXFfVkVGVF9GT3k3WkpzUkxQcVV0elFaSDFESVBfWW1uMkg4OVdXS2NobkhEdWVUeXZxNjdqY0k3bHV3Wlh3aDBxQkJhVUNLdnJSZUJsaFNyRHlMZURDa1dscUJyYjRWWUwwOGV2emlpUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "first_solar-2026-11-26-005",
+    "date": "2026-11-26",
+    "companies": [
+      "first_solar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "First Solar Price, FSLRC Price, Live Charts, and Marketcap - Coinbase Brazil - Coinbase",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3R0RkNwa0tQRkk3dmdJM3U2bTZJdXNlSEl1Q2Nmbm50a3AxYUN4YXJvcHdnR3RqREtXV3JrR29Mcm9oaXpyS0JNaE1nb293dDVqakk4a0thNTc0Z1pPMndXQXdkZTdPY3QyRFkwY3",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3R0RkNwa0tQRkk3dmdJM3U2bTZJdXNlSEl1Q2Nmbm50a3AxYUN4YXJvcHdnR3RqREtXV3JrR29Mcm9oaXpyS0JNaE1nb293dDVqakk4a0thNTc0Z1pPMndXQXdkZTdPY3QyRFkwY3NFVEgwUm9mOVFMelNpZFlzM2VabmUxSWRzYXRJR3BkZ1MtZzQyQlpFMmFwR2piZ2dCOXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "first_solar-2026-11-26-006",
+    "date": "2026-11-26",
+    "companies": [
+      "first_solar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "How Is First Solar (NASDAQ:FSLR) Reshaping American Solar Manufacturing? - Kalkine Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQQU1DcEFRNWZ1dnM5NWhhaUlQRk9uTDRmd2N6cTBNbDV3MUtBUjE2NDExZ1ZXLTAyWkdBRVVhenZQaEFUaXNJRUdjUFA0YzVoV09BVncxQ2s3Rm9wclVhYVNDT1hKR0R1eDl3cU5FMH",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQU1DcEFRNWZ1dnM5NWhhaUlQRk9uTDRmd2N6cTBNbDV3MUtBUjE2NDExZ1ZXLTAyWkdBRVVhenZQaEFUaXNJRUdjUFA0YzVoV09BVncxQ2s3Rm9wclVhYVNDT1hKR0R1eDl3cU5FMHFjU1NrMGJFT015d20zX2c1ZTVJM19pZFNtSjNyRXdQa1EtQVg5NkJ5M2pDNWNBQVc3ZVd5SGlkN2VVc0s1RDVn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-26-007",
+    "date": "2026-11-26",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "HORN Glass Industries to Exhibit at UzGlass Expo 2026 in Tashkent - glassonweb.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPS0VtZnlGcEJFV24wXzM3UVhnT1hNMFRXMlZ0cF9oZUF4RVYzWE81SG9hU3RNWkYyeVJqQ2lWMDRKOGtORXBnYjdwRTY3cEdTY1dUUlczSjJ2UUhFMnZMUHdyTVFDd3k4M2NVZS1wdG",
+    "sources": [
+      {
+        "name": "google_glass_industry",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS0VtZnlGcEJFV24wXzM3UVhnT1hNMFRXMlZ0cF9oZUF4RVYzWE81SG9hU3RNWkYyeVJqQ2lWMDRKOGtORXBnYjdwRTY3cEdTY1dUUlczSjJ2UUhFMnZMUHdyTVFDd3k4M2NVZS1wdG45WnlpZ3ROV2tNVDgxZXN0aWx6V2xHOGJIbl9RYXlsZDg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-26-008",
+    "date": "2026-11-26",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Haldyn Glass acquires Heinz Glas’s 43.2% stake in JV for Rs 45 cr - The Times of India",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswJBVV95cUxOVTdXV19ybjNhTDNkd25ObVhlcTdqcFhzVjNXaG9zUl9nYk1LRVlxSUlyN3dxdVZJNFF4QzZtUW9tQlV5RVhMMldZUkVfQ2NCU2FxYjdnNkpGSmVybm1ic29IdktHVmpxUUZtaklNSE",
+    "sources": [
+      {
+        "name": "google_glass_industry",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOVTdXV19ybjNhTDNkd25ObVhlcTdqcFhzVjNXaG9zUl9nYk1LRVlxSUlyN3dxdVZJNFF4QzZtUW9tQlV5RVhMMldZUkVfQ2NCU2FxYjdnNkpGSmVybm1ic29IdktHVmpxUUZtaklNSExHZnBLMzE3MnJfbDBuMy1nbnhCcEpCQkM1VkY4Y05jRi02c3RzVjYzWmE0WWxkQ2JjdmRJc2p0SGRLM3J3blBrZWdsOWZzN002MG4yamxkMlFmeFhTV2tvU3pvSC1sMVM4SEY1MjE0VzYwZFJIUXlQWWJudUVpX0ZDUkVwbXdQOFlaejNSX180eE1FeU92OUtqNEoyZXFrejRPT2FkRVV2ekVJMGdIdkF3TkJKREhmLVh4LU9mSGRwZjF3WWFyZUJpRzA00gHoAUFVX3lxTE90RWxXM3pVWGlmV1pJLTdJOUlNS3Zmb1FTakdYNXprTU1sNzA3QmhyME5yclNQWEZyRC1CajI0V1dscGJZaE1Cek9IRHJNaUcxWWRsQTVTbmYxTGdJTU9jUFJQek9EMVRSMlowLURCYkY3SFQ4cFd6TEhwamlPTG5wTE83aEw5ZE9GZHRIbFNqWTBtMXlTeHBnNWR1cVlDYlVhM3lpUHpiZXN4bUlXOGZuTEZWVFlhcG5uN1RNcFBfcWFwMkxxRjlic0ZDdjlMSDEwdnFmZGxwazlOZ2RjNXNSS1RRaUN4RW8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tata_chemicals-2026-11-25-001",
     "date": "2026-11-25",
     "companies": [
@@ -107,6 +263,49 @@
       {
         "name": "construction_dive",
         "url": "https://www.constructiondive.com/news/apartment-projects-start-construction/875718/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-11-25-007",
+    "date": "2026-11-25",
+    "companies": [
+      "corning",
+      "owens_corning"
+    ],
+    "topics": [
+      "earnings",
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (NYSE:OC) Sees Heavy Trading as a Doors Impairment Shapes Third Quarter 2026 Results and the Fourth Quarter Outlook - kalkine.ca",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZ2Y1WnlTX1BSR2RhZ0tsOUN0Y2hvaWJjN0NQMXRLUWRUTURLQ1AyckJNbVIwbEpORlNiNzY3UU9LbnhKLWFUY0xIVEtmanBlX1dpeTBfWWkxWVJNZTR3a1ZlYUdvdWVicTVfdEhPb2",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZ2Y1WnlTX1BSR2RhZ0tsOUN0Y2hvaWJjN0NQMXRLUWRUTURLQ1AyckJNbVIwbEpORlNiNzY3UU9LbnhKLWFUY0xIVEtmanBlX1dpeTBfWWkxWVJNZTR3a1ZlYUdvdWVicTVfdEhPb2tTUUxvYXRBLTNxYWJ3TUxkdTlPZnhhWjI5ZGdqVVB0OVBTQWVBbmczcXp4MU5lWXl4b2Q3LWdILUVGTW1IcmZxSHZzaGRGbDg1dmhSMEp2b3Q4XzR5ck9YSmZWTUtGdGRrTnZXbjE4c1E2ekdRazVwdkp1RXd3NjRyYWgxWklqcTFlMzZp?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "first_solar-2026-11-25-008",
+    "date": "2026-11-25",
+    "companies": [
+      "first_solar"
+    ],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Joby Aviation, Nextpower, Axon, First Solar, and Titan International stocks trade up, what you need to know - StockStory",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSDlBM0gxdXdsVmRZbzNCa0JtYjdhRnEycHFKeS1LSlAzNGc3RVQ0SlV3RVVmSFQ4NDNNWTRLUF90dTNyZHVlOGdNUXRiWGtLekxKMVBBa2plMHdUNnh2TEdlZUJjLXpHdXM5b3hvdV",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSDlBM0gxdXdsVmRZbzNCa0JtYjdhRnEycHFKeS1LSlAzNGc3RVQ0SlV3RVVmSFQ4NDNNWTRLUF90dTNyZHVlOGdNUXRiWGtLekxKMVBBa2plMHdUNnh2TEdlZUJjLXpHdXM5b3hvdVNxMGZaVlZXdFVvdFd1dXZmTmpvSFZmdXRaeWdpQjJ0OUpNTXo5ZU9aVkhmWWRuTDFCM1hQN09hM3ZxM3lyVDRVSF9Bb015aDZCYTJ1UWZwa1ZNWDlrUFVDM3lVWjRPOUlUdE5RNnh6VDl5eDViNnpKN3lXUDdsVWhYSHpDdHNGM3NTTGhk?oc=5",
         "type": "rss"
       }
     ]
@@ -558,6 +757,24 @@
       {
         "name": "construction_dive",
         "url": "https://www.constructiondive.com/news/jacobs-fiscal-q4-2026-life-sciences-advanced-manufacturing/875661/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-24-025",
+    "date": "2026-11-24",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Gulbrandsen Acquires IMACA Glass Coating Business to Expand Global Reach - ChemAnalyst",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQaDV4dkJuVWxhRDlPWkFhV2J5RGN3WmEwRTNHb05KcWd1VU9QOUZRRFd2UTYxV09LQ1FXckUzSFprLWNlcXNKWkkxWGpVN1hpMmZFRlMyNFJpa1JVb3daeDdfdU1XZVE5OThkZTZBdD",
+    "sources": [
+      {
+        "name": "google_glass_industry",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaDV4dkJuVWxhRDlPWkFhV2J5RGN3WmEwRTNHb05KcWd1VU9QOUZRRFd2UTYxV09LQ1FXckUzSFprLWNlcXNKWkkxWGpVN1hpMmZFRlMyNFJpa1JVb3daeDdfdU1XZVE5OThkZTZBdDdnMGVSOU80WFBqNUFfdHBYOENjQ01kVUFLdVo2ZDI2UWZxVkVtMkNReUlTTmRYSlRJd2FycDc3YW5tNEFQd2NUV0hMMzNtWTZvbnc?oc=5",
         "type": "rss"
       }
     ]
@@ -1282,6 +1499,26 @@
     ]
   },
   {
+    "id": "au_optronics-2026-11-21-012",
+    "date": "2026-11-21",
+    "companies": [
+      "au_optronics"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Mississippi ex rel. Hood v. AU Optronics Corporation: Finding CAFA To Be As Clear As An LCD - Legal 500",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxPemc0LWVFamkxU3FFN2cxUHJVeWR0TmxpczF0TG5rRFkxbFZTS0dmMEt5NXF2NElEMF96SzduZy1qeGo1WnlvTEN3SkNNa3hlV3M2ZVk0SnBuUUd1TWdDTGNCU0R4cld2UnFzS0JhWm",
+    "sources": [
+      {
+        "name": "au_optronics",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPemc0LWVFamkxU3FFN2cxUHJVeWR0TmxpczF0TG5rRFkxbFZTS0dmMEt5NXF2NElEMF96SzduZy1qeGo1WnlvTEN3SkNNa3hlV3M2ZVk0SnBuUUd1TWdDTGNCU0R4cld2UnFzS0JhWm51X3NWMTVvYzVqUm9YUkdpcHhsTEtDWVdzQXJ4MHVWWGlDLUJUSlJUMTI1X1M5VGFCVU00SkRnRGNfZkhNM2UyM1FmRmlsZzJ0cmt3SGxLNzhyVjJnRlJXNlJVTXdPVWU3OEh3ZEJkRVJVeDdLMU1TQ1k1UjVwN3JBTFBqbWxqQW1uN0NJU0xhazd0M0ExVXNhazR3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "saint_gobain-2026-11-20-001",
     "date": "2026-11-20",
     "companies": [
@@ -1662,6 +1899,26 @@
       {
         "name": "first_solar",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV3pMNXpaN2lDcGNWWlVOcWRKRGlpci11SGZCMFNnenhEQXZ1VlUyZy04aUxrQ3RkQjZHYmNVOXBaTzIxUTFLTzNzTk5veFhJVUdncC1SS0loRVFqSVJvbWJWTWZsbXpZcTk0dkVybFJPOXlmN2ZjaWU5Ynp0QWhSN2Zfak85WC1KQkVQaWJ3X2lUOXZxRVotUEJFWXp1enNoR3N5YmRKeG9wTC1KS0NKLUY4c2VfcVhmTmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "first_solar-2026-11-20-021",
+    "date": "2026-11-20",
+    "companies": [
+      "first_solar"
+    ],
+    "topics": [
+      "construction_activity"
+    ],
+    "impact": "neutral",
+    "title": "AGCO Completes Construction of First Solar Project Under VPPA - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkY5dHYtcnhzRFRYM0Vmem1tSmZGdDNCLTJJT2dyWTVWZ3VMUHRjY3J6V2toQWRhNng3dzdjUkl2elZvcjdDcC1tUVNOMjU4MjNBeUZISTc3TEVpX2N4SHlxTTE1R2FIYW9wb0RYYn",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkY5dHYtcnhzRFRYM0Vmem1tSmZGdDNCLTJJT2dyWTVWZ3VMUHRjY3J6V2toQWRhNng3dzdjUkl2elZvcjdDcC1tUVNOMjU4MjNBeUZISTc3TEVpX2N4SHlxTTE1R2FIYW9wb0RYYnk3UjM3bzlNamhwMVRCR0tuaVcwUElpTFBXUGFZMGowMU10Z3YxNWpzYVg0ZEU?oc=5",
         "type": "rss"
       }
     ]
