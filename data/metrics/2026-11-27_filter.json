@@ -1,0 +1,16 @@
+{
+  "total_raw": 425,
+  "dup_title": 170,
+  "no_date": 0,
+  "too_old": 200,
+  "gate1_fail": 26,
+  "gate2_fail": 11,
+  "passed": 18,
+  "gate2_samples": [
+    "Tata Chemicals Gets Responsible Care Logo from ICC for 3 Years - Rediff MoneyWiz",
+    "Tata Chemicals secures three-year Responsible Care permission from ICC - Manufacturing Today India",
+    "Tata Trusts Challenge Chandrasekaran’s Reappointment as Tata Sons Chairman Amid Leadership Dispute -",
+    "AGC Inc (SHJ.MU) Seasonal returns chart - Yahoo Finance Australia",
+    "Xinyi Solar Holdings Limited (XNYIF) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
