@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T16:44:23.332227Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "saint_gobain-2026-11-28-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "涉及產能"
+      ],
+      "title": "Andhra Pradesh clears ₹1,800 crore Saint-Gobain glass plant as Yokohama plans tyre expansion - Maritime Gateway",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWl9HSVRDazZRWmU3NzBDSFlSV1hKN2gtWU4tN1RoNTZUV3hZd0h1TjUtaFhVNXJRZG45SjVDVjU2YkpDdUZsXzJJaTNCa2R3LXV4TVNURnY2Y3Y0OWR5V3V2ZE80MXoxVjFIX0Q3UEtpRkZYYS1FcXR1Q1FlWXZmR2JrQTF5ejhVeThfdDkyVWtCY1liTjdzVzNnLUlFSTlicmFNQlhBU1Jkb1VpcDJVTFh5ZU5HNlJtaWFiS1M2bVRyb09QZldNZ2lNd2k?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "taiwan_glass-2026-11-28-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "TechChain Insights Q&A: AI Needs Two Kinds of Glass Cloth, Taiwan Glass Makes Both; Shares Down 34% - Smartkarma",
+      "companies": [
+        "taiwan_glass"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSV81T2ZtOG4zSGRCVVY5VlJXbGJDSzRUc2hkNHFpNHBEYUNRQ2dpMDV1ajJOLXUtMVFkanJfWEZmS2ZSX3NmZ2NfREpHaGZiMG04WkVoQlZSX0ZKX3N3aF96aWI1MUN0eExuY1N3OGs4Y0JoRXFvSHl5ZGFXaE9VZmc1RzVEU1ZPcFRONmU1NmNCelRQSDBZRzBLZzN3MVFWeWZfTno3TXNJWnBmR3pneUw5QWVMTVNDdVg4R0pURnBlS0NsYV81TnZWQzZzLUdLVEVpRkhwMGQyX3BLd3g5WXgzUzF4bHhicnM1bnVnTEtXSHI3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-28-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Aptera Motors Has Finally Delivered Its First Customer Car - Car and Driver",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGxTbG45ZjEwUnhjNHoxbmRKWmNNaDZFSHUxVDRsVWhDZm12VEVZU3BaaEI0N3Z3TGVfX09XQ3kzQ1FwUjBQV1pPV215RmZJbWZNbmp3UEQ1TC13TVhhbVFITExlVWZ0VzMyTkF6dDY2Nzd6Zkg3S2R2ci05VDBWaGNRRQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "innolux-2026-11-28-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "After Samsung, Prevalent Display sues BOE over former Innolux OLED patents - OLED-Info",
+      "companies": [
+        "innolux"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbHZfZWZ3Yk9sTzF6eHoxTngwdmNMUGtJWHBGSF9WdE5PRjNPM19nYk5ydFM0TEt4YV9URDVKcGlZS1Z5Q3c4cFVSc0h5eHFLY19XWTZtMFlLd1FXXzBQb3paNEJqdTNydmdWQ2p0LXdXZi1PT05ZeHRTbDFub0NnTlVkWnBRMEl1YVg3RnBrMVVzeXU2SWhORlgtX09MdFZxdEhJZWp3?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "saint_gobain-2026-11-28-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Saint-Gobain to Invest Rs. 110 bn in India as APAC Hub - Construction World",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "construction_activity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUY4ZUVxbXJDVmZrSFdwV0hoUlc0MkJsMFhyQUlmaFVXUjlVYmt6ODlfb25POWkxc3NGZFNzbzE5MGtHNS1uVGVjenZVR2FKTGhMa2tRQm1iRVNSUHhKaWx3SFl6X1o4VnJkVXlwNFJIbFFMVWFvT0tmcFNpTTlkZGVSZ1RSa1lxUi1zV3ZETU94NkVHeFVSb19XNHZzUDFvNjFHVC0xREJDQzlnWkxqeExCcEpVblNiOFdabnNLVkFrd05hWnc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "construction_activity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "saint_gobain",
+        "count": 2
+      },
+      {
+        "id": "taiwan_glass",
+        "count": 1
+      },
+      {
+        "id": "first_solar",
+        "count": 1
+      },
+      {
+        "id": "innolux",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "construction_activity",
+        "count": 1
+      },
+      {
+        "id": "capacity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 435,
+    "dup_title": 199,
+    "too_old": 187,
+    "gate1_blocked": 25,
+    "gate2_blocked": 11,
+    "passed": 13,
+    "pass_rate": "5.5%",
+    "gate2_block_rate": "4.7%",
+    "gate2_samples": [
+      "Tata Chemicals Receives Three-Year Responsible Care® Logo Usage Approval from ICC - Chemical Industr",
+      "Tata Chemicals Gets Responsible Care Logo from ICC for 3 Years - Rediff MoneyWiz",
+      "Tata Chemicals secures three-year Responsible Care permission from ICC - Manufacturing Today India",
+      "Tata Chemicals bags Responsible Care logo nod for Mithapur site until 2029 - Indian Chemical News",
+      "Owens Corning: A Recovery Story That Requires Patience (NYSE:OC) - Seeking Alpha"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為聖戈班、台灣玻璃、First Solar相關動態：「Andhra Pradesh clears ₹1,800 crore Saint-Gobain glass pla...」。主要關注主題為財報、建築活動、產能，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Andhra Pradesh clears ₹1,800 crore Saint-Gobain glass plant as Yokohama plans...（產能、財報）",
+        "level": "red"
+      },
+      {
+        "text": "TechChain Insights Q&A: AI Needs Two Kinds of Glass Cloth, Taiwan Glass Makes...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 435,
+  "dup_title": 199,
+  "no_date": 0,
+  "too_old": 187,
+  "gate1_fail": 25,
+  "gate2_fail": 11,
+  "passed": 13,
+  "gate2_samples": [
+    "Tata Chemicals Receives Three-Year Responsible Care® Logo Usage Approval from ICC - Chemical Industr",
+    "Tata Chemicals Gets Responsible Care Logo from ICC for 3 Years - Rediff MoneyWiz",
+    "Tata Chemicals secures three-year Responsible Care permission from ICC - Manufacturing Today India",
+    "Tata Chemicals bags Responsible Care logo nod for Mithapur site until 2029 - Indian Chemical News",
+    "Owens Corning: A Recovery Story That Requires Patience (NYSE:OC) - Seeking Alpha"
+  ]
+}
