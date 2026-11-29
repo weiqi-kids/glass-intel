@@ -1,0 +1,16 @@
+{
+  "total_raw": 420,
+  "dup_title": 195,
+  "no_date": 0,
+  "too_old": 179,
+  "gate1_fail": 21,
+  "gate2_fail": 13,
+  "passed": 12,
+  "gate2_samples": [
+    "Tata Chemicals bags Responsible Care logo nod for Mithapur site until 2029 - Indian Chemical News",
+    "Tata Chemicals Gets Responsible Care Logo from ICC for 3 Years - Rediff MoneyWiz",
+    "Tata Trusts Challenge Chandrasekaran’s Reappointment as Tata Sons Chairman Amid Leadership Dispute -",
+    "Supreme Court hears Kajiado county rates appeal against Tata Chemicals - The Star, Kenya",
+    "Owens Corning: A Recovery Story That Requires Patience (NYSE:OC) - Seeking Alpha"
+  ]
+}

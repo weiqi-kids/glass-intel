@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-29",
+  "date_range": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "generated_at": "2026-11-29T16:50:46.629499Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "corning-2026-11-25-007",
+      "date": "2026-11-25",
+      "title": "Owens Corning (NYSE:OC) Sees Heavy Trading as a Doors Impairment Shapes Third Quarter 2026 Results and the Fourth Quarter Outlook - kalkine.ca",
+      "importance_score": 0.95
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "inventory": {
+      "this_week": 10,
+      "last_week": 20,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    },
+    "earnings": {
+      "this_week": 50,
+      "last_week": 44,
+      "week_over_week_change": "+14%",
+      "sentiment_this_week": 0.03
+    },
+    "construction_activity": {
+      "this_week": 9,
+      "last_week": 5,
+      "week_over_week_change": "+80%",
+      "sentiment_this_week": 0.11
+    },
+    "glass_price": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "capacity": {
+      "this_week": 2,
+      "last_week": 1,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": 0.25
+    },
+    "guidance": {
+      "this_week": 3,
+      "last_week": 2,
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": 0.0
+    },
+    "auto_glass_trends": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.5
+    },
+    "glass_fiber_electronics": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "tata_chemicals": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "corning": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "owens_corning": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "taiwan_glass": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "saint_gobain": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "oi_glass": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "first_solar": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "solvay": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "longi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "flat_glass": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "innolux": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 105,
+        "last": 123,
+        "change_pct": -14.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-23",
+      "event_count": 25,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-11-24",
+      "event_count": 26,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-11-25",
+      "event_count": 10,
+      "sentiment_avg": -0.05
+    },
+    {
+      "date": "2026-11-26",
+      "event_count": 15,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-27",
+      "event_count": 17,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 9,
+      "sentiment_avg": 0.11
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 3,
+      "sentiment_avg": 0.33
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-23 ~ 2026-11-29）共 105 則事件，重點為「Owens Corning (NYSE:OC) Sees Heavy Trading as a...」。財報、庫存、建築活動為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "塔塔化工",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "康寧",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Owens Corning",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

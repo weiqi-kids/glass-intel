@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:50:46.534367Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "oi_glass-2026-11-29-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages O-I Glass, Inc. Investors to Secure Counsel Before ... - Black Hills Pioneer",
+      "companies": [
+        "oi_glass"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeEhoVDQtYk5pNS1BWGU0RHQwWFd5dW1QVF8tQWRHeEJHX1hvUnBqelNQcUJDeTd1Qnc1dkphM2xxYlhJRjJQeHBmWS02bnM3Q2NTUXR6RUpyX20yNmVzMTJwbW9pb1pUSVE0bEtUejc1THAtZzZQUU5aV0JNYzlrQXh0OWhLdnpzbDZHMU0xclVSS08wYVpBX0ktZ1czNVNGQ1d3OVc2SzFpUi1nRlNvRGxJaFA0T1NTMUw1M2NTNU5LVzZwd01OWVdhd0lnLU9PQXRIam9lc290V1RLUVVMMzFDcVotWks5RHhxNGVpMHphcTZqUHZlTDQzU1NmbklYX29OS25Yc3p2ckNv?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "oi_glass-2026-11-29-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Did O-I Glass's 67% Drop Catch You Out? What Investors Missed - Yahoo Finance",
+      "companies": [
+        "oi_glass"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcHdicmVjN3ZuVEdGMGdpQ3h6bHhvbHhsTmNqZ0tQNGxLNkJUdmlQS3V5aWlUeHV6YlRkekZvejZUbklnTDV5akZ2X0MxM2ZTc0JrMWxtSUpJWDZONVhTSUEwaWZwTl9MZ2djaVFxMGw0S3FnRUFJVjgyUVBOM2E4VDJSNHQ2bGlzNkxUSDlR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-29-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "glass_fiber_electronics"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "glass_fiber_electronics": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "oi_glass",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "glass_fiber_electronics",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 420,
+    "dup_title": 195,
+    "too_old": 179,
+    "gate1_blocked": 21,
+    "gate2_blocked": 13,
+    "passed": 12,
+    "pass_rate": "5.3%",
+    "gate2_block_rate": "5.8%",
+    "gate2_samples": [
+      "Tata Chemicals bags Responsible Care logo nod for Mithapur site until 2029 - Indian Chemical News",
+      "Tata Chemicals Gets Responsible Care Logo from ICC for 3 Years - Rediff MoneyWiz",
+      "Tata Trusts Challenge Chandrasekaran’s Reappointment as Tata Sons Chairman Amid Leadership Dispute -",
+      "Supreme Court hears Kajiado county rates appeal against Tata Chemicals - The Star, Kenya",
+      "Owens Corning: A Recovery Story That Requires Patience (NYSE:OC) - Seeking Alpha"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為O-I Glass相關動態：「ROSEN, LEADING INVESTOR COUNSEL, Encourages O-I Glass, In...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "ROSEN, LEADING INVESTOR COUNSEL, Encourages O-I Glass, Inc. Investors to Secu...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Did O-I Glass's 67% Drop Catch You Out? What Investors Missed - Yahoo Finance（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
