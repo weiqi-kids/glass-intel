@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-30",
+  "date_range": {
+    "start": "2026-11-24",
+    "end": "2026-11-30"
+  },
+  "generated_at": "2026-11-30T21:01:26.304828Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "corning-2026-11-25-007",
+      "date": "2026-11-25",
+      "title": "Owens Corning (NYSE:OC) Sees Heavy Trading as a Doors Impairment Shapes Third Quarter 2026 Results and the Fourth Quarter Outlook - kalkine.ca",
+      "importance_score": 0.95
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 48,
+      "last_week": 47,
+      "week_over_week_change": "+2%",
+      "sentiment_this_week": 0.02
+    },
+    "inventory": {
+      "this_week": 9,
+      "last_week": 20,
+      "week_over_week_change": "-55%",
+      "sentiment_this_week": 0.0
+    },
+    "capacity": {
+      "this_week": 4,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.12
+    },
+    "guidance": {
+      "this_week": 3,
+      "last_week": 2,
+      "week_over_week_change": "+50%",
+      "sentiment_this_week": 0.0
+    },
+    "construction_activity": {
+      "this_week": 10,
+      "last_week": 5,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": 0.12
+    },
+    "auto_glass_trends": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.5
+    },
+    "glass_fiber_electronics": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "tata_chemicals": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "solvay": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "saint_gobain": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "first_solar": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "corning": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "owens_corning": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "taiwan_glass": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "longi": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "flat_glass": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "innolux": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "oi_glass": {
+      "event_count": 4,
+      "sentiment_avg": 0.25,
+      "rank": 6
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 101,
+        "last": 133,
+        "change_pct": -24.1
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-24",
+      "event_count": 26,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-11-25",
+      "event_count": 11,
+      "sentiment_avg": -0.05
+    },
+    {
+      "date": "2026-11-26",
+      "event_count": 15,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-27",
+      "event_count": 19,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 9,
+      "sentiment_avg": 0.11
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 4,
+      "sentiment_avg": 0.25
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 17,
+      "sentiment_avg": 0.01
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-24 ~ 2026-11-30）共 101 則事件，重點為「Owens Corning (NYSE:OC) Sees Heavy Trading as a...」。O-I Glass表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "塔塔化工",
+        "reason": "本週出現 7 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "聖戈班",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "First Solar",
+        "reason": "本週出現 7 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

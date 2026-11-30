@@ -1,0 +1,16 @@
+{
+  "total_raw": 392,
+  "dup_title": 162,
+  "no_date": 0,
+  "too_old": 177,
+  "gate1_fail": 21,
+  "gate2_fail": 10,
+  "passed": 22,
+  "gate2_samples": [
+    "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans",
+    "Tata Chemicals Gets Responsible Care Logo from ICC for 3 Years - Rediff MoneyWiz",
+    "Tata Chemicals secures three-year Responsible Care permission from ICC - Manufacturing Today India",
+    "Tata Chemicals Receives Three-Year Responsible Care® Logo Usage Approval from ICC - Chemical Industr",
+    "Tata Chemicals bags Responsible Care logo nod for Mithapur site until 2029 - Indian Chemical News"
+  ]
+}
