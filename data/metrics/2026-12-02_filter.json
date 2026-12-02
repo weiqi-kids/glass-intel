@@ -1,0 +1,16 @@
+{
+  "total_raw": 427,
+  "dup_title": 174,
+  "no_date": 0,
+  "too_old": 185,
+  "gate1_fail": 21,
+  "gate2_fail": 8,
+  "passed": 39,
+  "gate2_samples": [
+    "Why Tata Chemicals Share Price Is Rising - Equitymaster",
+    "Tata Chemicals Gets Responsible Care Logo from ICC for 3 Years - Rediff Money",
+    "Tata Chemicals Receives Three-Year Responsible Care® Logo Usage Approval from ICC - Chemical Industr",
+    "Owens Corning: A Recovery Story That Requires Patience (NYSE:OC) - Seeking Alpha",
+    "Xinyi Solar Holdings Limited (13X0.F) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
