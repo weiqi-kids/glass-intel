@@ -1,0 +1,16 @@
+{
+  "total_raw": 426,
+  "dup_title": 163,
+  "no_date": 0,
+  "too_old": 188,
+  "gate1_fail": 28,
+  "gate2_fail": 15,
+  "passed": 32,
+  "gate2_samples": [
+    "Tata Magadi plunges into losses after suspension of operations - Business Daily",
+    "Solvay Secures 570,000 Carbon Credits as Green River Cuts Methane Emissions - ChemAnalyst",
+    "Xinyi Glass Holdings Ltd (XI9.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Xinyi Solar Holdings Ltd (13X.HM) Seasonal returns chart - Yahoo Finance UK",
+    "Xinyi Solar Holdings Limited (13X0.F) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

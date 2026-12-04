@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-04",
+  "date_range": {
+    "start": "2026-11-28",
+    "end": "2026-12-04"
+  },
+  "generated_at": "2026-12-04T16:45:25.069625Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "corning-2026-12-03-014",
+      "date": "2026-12-03",
+      "title": "Owens Corning Raises Quarterly Dividend $0.04 to $0.83 a Share, Payable Jan. 21 to Holders of Record Jan. 4 - marketscreener.com",
+      "importance_score": 1.0
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 29,
+      "last_week": 49,
+      "week_over_week_change": "-41%",
+      "sentiment_this_week": 0.14
+    },
+    "construction_activity": {
+      "this_week": 5,
+      "last_week": 8,
+      "week_over_week_change": "-38%",
+      "sentiment_this_week": 0.05
+    },
+    "capacity": {
+      "this_week": 5,
+      "last_week": 1,
+      "week_over_week_change": "+400%",
+      "sentiment_this_week": 0.2
+    },
+    "glass_fiber_electronics": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "inventory": {
+      "this_week": 2,
+      "last_week": 13,
+      "week_over_week_change": "-85%",
+      "sentiment_this_week": 0.0
+    },
+    "auto_glass_trends": {
+      "this_week": 1,
+      "last_week": 2,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "taiwan_glass": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "saint_gobain": {
+      "event_count": 15,
+      "sentiment_avg": 0.2,
+      "rank": 1
+    },
+    "first_solar": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "innolux": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "oi_glass": {
+      "event_count": 5,
+      "sentiment_avg": 0.2,
+      "rank": 4
+    },
+    "tata_chemicals": {
+      "event_count": 7,
+      "sentiment_avg": 0.14,
+      "rank": 2
+    },
+    "longi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "corning": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 8
+    },
+    "owens_corning": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 9
+    },
+    "xinyi_glass": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 121,
+        "last": 115,
+        "change_pct": 5.2
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-28",
+      "event_count": 9,
+      "sentiment_avg": 0.11
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 4,
+      "sentiment_avg": 0.25
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 20,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 39,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 13,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 22,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 14,
+      "sentiment_avg": 0.21
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-28 ~ 2026-12-04）共 121 則事件，重點為「Owens Corning Raises Quarterly Dividend $0.04 t...」。康寧、Owens Corning表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "聖戈班",
+        "reason": "本週出現 15 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "First Solar",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "O-I Glass",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
