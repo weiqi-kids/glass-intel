@@ -1,0 +1,16 @@
+{
+  "total_raw": 436,
+  "dup_title": 195,
+  "no_date": 0,
+  "too_old": 175,
+  "gate1_fail": 30,
+  "gate2_fail": 22,
+  "passed": 14,
+  "gate2_samples": [
+    "Why Tata Chemicals Share Price Is Rising - Equitymaster",
+    "Tata Magadi plunges into losses after suspension of operations - Business Daily",
+    "Tata Chemicals Ltd. Technical Momentum Shifts Amid Bearish Monthly Indicators - MarketsMojo",
+    "Solvay Secures 570,000 Carbon Credits as Green River Cuts Methane Emissions - ChemAnalyst",
+    "Owens Corning: A Recovery Story That Requires Patience (NYSE:OC) - Seeking Alpha"
+  ]
+}

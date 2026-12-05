@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:56:05.085061Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tata_chemicals-2026-12-05-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Live Tata Chemicals Limited (TATACHEM/INR) Technical Analysis - Traders Union",
+      "companies": [
+        "tata_chemicals"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUEhPWTdfQ3VYZUF4YnlpQVE4N0lacnpHY3ozVkRWZy1va29GaXV6YzNvdVhKeDlTTUpORko5Y25KckhCVlphRzdtMXZxbEdKVVItQXZGeG5MblNncmFkZXItdlZnSzZEeW85WC1vWl9fd1Vq?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-05-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "An Ohio factory worker lost a finger while replacing a furnace heating element in January; the US Labour - The Times of India",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxObUxKdEhUOTk1eHV5TlNzZTFReHdfTUQ1UmUza20zZXpBbVhhcVlGcWhGdkFtWFoxY1RUcU5hRjVsamxUWjd1MV9nMFQ1bExrSnVrb0tPNl9LTTI4MGFJRWlKMjJGQjFNVGJoNlYtcVcxdWpUSHVfcW5lODhhNnBTaTIwMS0zSFBqXzhGTExHX281ZHNwa3haZjhlaEF5UmlnRkM5aWpreGxfQkVKOHlKblU3VlBkZldvSk5FUTJNUkZ4UXBGNnlQcHFNVFZvQkU3aXg1dHVoSlZBQ25ibzZaRFc3YnhtclM2NVVNRzhtbHZnclNtbTYybTFscThPTEk2WDJiYmIwZm8zTWR4VmVzZVZPSmFYVkt1RDc3bVgyaG16LW1PNTdwLVg2NjdrMnl4ZWZaaDM0RzBBZDZGVm84ZngyWnFNblAyaTJEWUx2ckFUVTlpcnZlWmxVbDBQdmR6NmFycVFsRDg4WjhuLWdPS3NXUlNLbkZRRmfSAf8CQVVfeXFMTU9iaE9JRGV4Y1dHdkhJejNoVnpQMWd3ZVZBN2gyYm5TN0lOWXRIdTlvWDlPUTZhQzZHV21fZXVkcEMwVW5ndzNZUDRNNjlzTHN6QmxHT2dsRkJxSUVWc3pWaEs2QVhBb1hCQkJMc1Y0YXA3ZzRoVG1CblFFOUdfYVduenpMSTVsdnlIZjMxWDJPUlhROXd2Z1NkYW5Ca0hpaXBNbXo1LURSZkhpMHpGTS0tX3BQajBvc3dwQ1p0ZU9QX0lrdk9iWXdHbUxtMHloUWFqS2lpejFMcDc1VnpCVmN0bzd4MjNzcjVDZWx0V3FnNGlpZnRfcFpIYTlYaEdVOThyc21Ia2JvMlNuUUtlaWFZSzV3ZzY5a0F2c1RpRTZ4VFh2VlpXN1VFT0JOR0wxSjNuUV94TDNkenFhd0VjeWRLSjlYYWRvYUs4alMyc3VNdkhtWHRPbzhpNlNxLUdINjFubTdrTTh2dWJOWTRlQnFFcmZXZUk5T2ppWUstTzA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "tata_chemicals",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 436,
+    "dup_title": 195,
+    "too_old": 175,
+    "gate1_blocked": 30,
+    "gate2_blocked": 22,
+    "passed": 14,
+    "pass_rate": "5.8%",
+    "gate2_block_rate": "9.1%",
+    "gate2_samples": [
+      "Why Tata Chemicals Share Price Is Rising - Equitymaster",
+      "Tata Magadi plunges into losses after suspension of operations - Business Daily",
+      "Tata Chemicals Ltd. Technical Momentum Shifts Amid Bearish Monthly Indicators - MarketsMojo",
+      "Solvay Secures 570,000 Carbon Credits as Green River Cuts Methane Emissions - ChemAnalyst",
+      "Owens Corning: A Recovery Story That Requires Patience (NYSE:OC) - Seeking Alpha"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為塔塔化工相關動態：「Live Tata Chemicals Limited (TATACHEM/INR) Technical Anal...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Live Tata Chemicals Limited (TATACHEM/INR) Technical Analysis - Traders Union（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "An Ohio factory worker lost a finger while replacing a furnace heating elemen...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
