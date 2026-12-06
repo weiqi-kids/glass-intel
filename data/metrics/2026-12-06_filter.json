@@ -1,0 +1,16 @@
+{
+  "total_raw": 435,
+  "dup_title": 194,
+  "no_date": 0,
+  "too_old": 181,
+  "gate1_fail": 29,
+  "gate2_fail": 16,
+  "passed": 15,
+  "gate2_samples": [
+    "Tata Magadi plunges into losses after suspension of operations - Business Daily",
+    "Why Tata Chemicals Share Price Is Rising - Equitymaster",
+    "AGC Inc (SHJ.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Xinyi Glass Holdings Ltd (XI9.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Xinyi Solar Holdings Ltd (13X.HA) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
