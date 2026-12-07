@@ -1,5 +1,353 @@
 [
   {
+    "id": "unknown-2026-12-07-001",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: 11x token efficiency and 22-day design runtime reduction - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPMUxkUXYtY3paM3NFNWVYXzduWE9oSU5DdXdRQ3NWbF9kQ3NzMVZ0cE9YVjZRWU9LcE51alUxcHFuMnl6bDJmWE5feE9YZXNWUERneTB3NVBIUkVGOVV1QTBKRXdweWRrT0JMdFllT0",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMUxkUXYtY3paM3NFNWVYXzduWE9oSU5DdXdRQ3NWbF9kQ3NzMVZ0cE9YVjZRWU9LcE51alUxcHFuMnl6bDJmWE5feE9YZXNWUERneTB3NVBIUkVGOVV1QTBKRXdweWRrT0JMdFllT0lvNmxfRU4ySHJERXlkVXdOc3BtbFRUY2hfVFpGTGlhek1JTjhIUlQwTFNKWVlzcHRVekUtbHoyTnYyeWl1N3dadFJ3dDVDRkItUWVncmhjc2l3UW03WE9uVm1yUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "fuyao-2026-12-07-002",
+    "date": "2026-12-07",
+    "companies": [
+      "fuyao"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Fuyao Glass America Fined for Safety Violations - EHS Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNeF9mZ3ViVWVMc2VBRERzc19JUTNadlFQd0tERWRObDV0a2FtY1NXNWowTWFRLXVqNE9uSkxzRW41TXFXdXFhSHZONGxyVS1fdGpvQ2JrZ0huMVdsSzdkTEl1NVJjdEVVMHhNSEdydT",
+    "sources": [
+      {
+        "name": "fuyao",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeF9mZ3ViVWVMc2VBRERzc19JUTNadlFQd0tERWRObDV0a2FtY1NXNWowTWFRLXVqNE9uSkxzRW41TXFXdXFhSHZONGxyVS1fdGpvQ2JrZ0huMVdsSzdkTEl1NVJjdEVVMHhNSEdydTRGbGdMNjFabEFSUzQ4dEdoNVRfZ182YUVUb0M5VFBSUlgxalpOUnBmR2k5LW9VZ29iSk85dG1n?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-07-003",
+    "date": "2026-12-07",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Saint-Gobain Completes Acquisition Of D.S. Brown In North America - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTExZmU2SkJhT1h2OGlzcDZ0cGFEMFRXdWFXS2JEU09oVFlxZEpYSnUxNUpSY3dDaEJXTTFnSGtxNjNGMmVjbzJvcUd1b09VQ3pRWU1vZ1ZKZUhoQXhvSXdEX2F2SjROenFIeVROZl",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTExZmU2SkJhT1h2OGlzcDZ0cGFEMFRXdWFXS2JEU09oVFlxZEpYSnUxNUpSY3dDaEJXTTFnSGtxNjNGMmVjbzJvcUd1b09VQ3pRWU1vZ1ZKZUhoQXhvSXdEX2F2SjROenFIeVROZl9fYlVHUE5GRjV3ZFc0RHRYMktOb1E0bzdEc2gweDJPNFk2LWxTQWFqNlJ5OVhrZm53VEJBcG1la2swZS11QUNVYjd6a1hCZl9HbzM4SVcwVDJkSVVrSmpZVlVUNzA0Tzg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-07-004",
+    "date": "2026-12-07",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Gibraltar Industries Completes $208 Million Sale of Infrastructure Business to Saint-Gobain - citybiz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNEJfME5McFhIS2hCRXNXVEhFQ3BrLUl2S2JoM3ZnRnAzcVc3MFBOQUdkdlBNMWdXalp0c1RPTUVQOWRYQzJkVjFDb1FOd0cxYWFwaXRwQXFGN1lSUnZQYWN2RzlMN01IN1BLLUxyeD",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNEJfME5McFhIS2hCRXNXVEhFQ3BrLUl2S2JoM3ZnRnAzcVc3MFBOQUdkdlBNMWdXalp0c1RPTUVQOWRYQzJkVjFDb1FOd0cxYWFwaXRwQXFGN1lSUnZQYWN2RzlMN01IN1BLLUxyeDRaTXpsNzdNbnpUcElzM2RCX1V0cEFubHVkVWJmSzRiT3hYalc5QVA3RGhid0ZNelpBOTYzV1lmTS1LMEZyM2FNRVFZcXU4UlRRdjZ5RmNPU05sX1pnY2JkVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-07-005",
+    "date": "2026-12-07",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Saint-Gobain completes acquisition of U.S.-based D.S. Brown - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjhqOWc2NENmdGNUdE41ZmVSakRZTFNwclU5dFVkbWhpWm1ISHV3ck9lUTBqZ2gyNzZxSTQ2OUNfczFMbGlUanRxVURSY21jV0xKYlF3N1BDRXRkWkR1YjFBeDh5ZkwwX2tvSGoyaF",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjhqOWc2NENmdGNUdE41ZmVSakRZTFNwclU5dFVkbWhpWm1ISHV3ck9lUTBqZ2gyNzZxSTQ2OUNfczFMbGlUanRxVURSY21jV0xKYlF3N1BDRXRkWkR1YjFBeDh5ZkwwX2tvSGoyaFJFX3VuUGhnYUxBcDRROXYydXczMVJ2OGNaRXBxNDJNTlFhbkU0VWxZd0pqRmxTMWZrT09wM3Nkak9JT1Y0X2s0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-07-006",
+    "date": "2026-12-07",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Gibraltar Industries sells D.S. Brown unit to Saint-Gobain for $208M - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFlNTG91b0l2X2VaRU9jVXNiOFlRTmVBUUNKdjNRQzEwaFpqTE40c291bjlfVkJ3ckdQcXdIalVPVzlPb0hsSzRfdmJmX1RpdjczN3hLTEV0cGs0RHdUbVRnOFZDQ1QyUWYyYkVvZG",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFlNTG91b0l2X2VaRU9jVXNiOFlRTmVBUUNKdjNRQzEwaFpqTE40c291bjlfVkJ3ckdQcXdIalVPVzlPb0hsSzRfdmJmX1RpdjczN3hLTEV0cGs0RHdUbVRnOFZDQ1QyUWYyYkVvZGRZb3Y2dTd3WHJuU2ZIYjNtbXhlY1UyeGhWQy1mWU9BZ2M1d0pWcU9jSUZldkFJTEp5cEtFRnVsY1hNZDU0OHV4c0h2b3JVXzlHdEdfYmRB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-07-007",
+    "date": "2026-12-07",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "France's Saint-Gobain acquires Czech chemicals producer Stachema - Fibre2Fashion",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU3FSQUJsQlV1N0NMLW1NblhmN204R3RpV1NLdTI0ZDk3LTVpOXNJT3llMTdxdFhKa3hPckk1ZnRmejlESFQ1YUU2OEdHeDJGZ2N4SnUyX09vNy1aeFJkWnNhOTBSLUlPTmI5MnFTOV",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU3FSQUJsQlV1N0NMLW1NblhmN204R3RpV1NLdTI0ZDk3LTVpOXNJT3llMTdxdFhKa3hPckk1ZnRmejlESFQ1YUU2OEdHeDJGZ2N4SnUyX09vNy1aeFJkWnNhOTBSLUlPTmI5MnFTOV9hbC1sbjZsUEdWTTlUaHFqWW81elR4MVh1a1l0RHNuZTJEdjdiRklMakJIaVdWOFVxX2dEMndYa0QySE0zeUZEcUVEcE1FYnhMemRLdTVrUjFBZFJqVlhTbDZOOGUyblJVX0Iw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-07-008",
+    "date": "2026-12-07",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Saint-Gobain reaches out to next generation of workers - Hardlines",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQdm1rREdlWkJDdms2ZEVlbU0wYWx0dlZiUEh6ZFdUekhTM19HX3VHOW8yNXN3Szd2a1lmektpaFAyQ3BtR1IxcmN3eWY2VWduUjZKZmJUcVl2RllJd2wyWk1KWFM5bkdXQXFFb2lGdm",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdm1rREdlWkJDdms2ZEVlbU0wYWx0dlZiUEh6ZFdUekhTM19HX3VHOW8yNXN3Szd2a1lmektpaFAyQ3BtR1IxcmN3eWY2VWduUjZKZmJUcVl2RllJd2wyWk1KWFM5bkdXQXFFb2lGdmxaM2MwajZMWmtSRkd1WkR4dFU3ajMzdFlCdmNKQ041eEdTOFk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-07-009",
+    "date": "2026-12-07",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "construction_activity",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Saint-Gobain targets 20,000 construction skills qualifications by 2035 - TheBusinessDesk.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNRndwSzJHVEV0aEZhMlgxUk1FTjJ5TmgxVlhYa1FYQ3cwMWVEMFN1Ulp5TURvSzd6UHdEcjNLa2I4Y0RkeGxLZ3ZMWUFKNFFWRTBuUFdFd2VIbkhXTlpnR1VKMmthWTlwWjNzaGpndG",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRndwSzJHVEV0aEZhMlgxUk1FTjJ5TmgxVlhYa1FYQ3cwMWVEMFN1Ulp5TURvSzd6UHdEcjNLa2I4Y0RkeGxLZ3ZMWUFKNFFWRTBuUFdFd2VIbkhXTlpnR1VKMmthWTlwWjNzaGpndGc4WG1XczVORWRGTnpJZUpCQXFRNXMxWWczdnU0UXVVaVhoaVJacjloZnh4YWhZRFJmNG9fVDA4R1VtQjVvS3QzQVp3dWFKT25lOTlIdFlsQ2ZxbWtNVlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "oi_glass-2026-12-07-010",
+    "date": "2026-12-07",
+    "companies": [
+      "oi_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "O-I Glass faces a securities class action alleg... - Pluang",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPb0wwR1pRMWdDS1gwcjYtYXl2RlpfdUR5RDg5QzZSc0o3Q3c1NnpWaTA0TmhGLVZNNlprT3ItVzBiRmdZd2xrTWRtMW96Z3h5N2FteXU3MHNmbjNQX056LWE5WFo5bUNuamRrbmdud2",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb0wwR1pRMWdDS1gwcjYtYXl2RlpfdUR5RDg5QzZSc0o3Q3c1NnpWaTA0TmhGLVZNNlprT3ItVzBiRmdZd2xrTWRtMW96Z3h5N2FteXU3MHNmbjNQX056LWE5WFo5bUNuamRrbmdud2U3eDEwYWZNMnhWODlWYjNnb3JPdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-12-07-011",
+    "date": "2026-12-07",
+    "companies": [
+      "longi"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Solar Cell Efficiency Tables V69: Longi 28.3% Silicon Cell, 35.5% Perovskite Tandem - News and Statistics - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPUExiM1JsU1dZdS15aFZXZV9xZEVvN0R1bnJNbko0aU5pQU54Y3pUS19KVElZUkc1ay14SHhJdXozcjVRaG5xWmtmQ2t4RUlRV1pIVW54UzhXd0tIb2lVazl3aDd1TDZ4S1ZDa0ExcV",
+    "sources": [
+      {
+        "name": "longi",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUExiM1JsU1dZdS15aFZXZV9xZEVvN0R1bnJNbko0aU5pQU54Y3pUS19KVElZUkc1ay14SHhJdXozcjVRaG5xWmtmQ2t4RUlRV1pIVW54UzhXd0tIb2lVazl3aDd1TDZ4S1ZDa0ExcVBxeG5lUGc3V0hPTlB0anVEMFQ3NGMzdUI2MW1fYkJoSGVXY2czS0NHXzl1dlYxYlRLOUNmcnNqOENSNm14QnFvQ1pRd0pUMk5lYnpUag?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "first_solar-2026-12-07-012",
+    "date": "2026-12-07",
+    "companies": [
+      "first_solar"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "How Much Further Could First Solar Stock Fall? - Trefis",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlE4UWZlU0ZlVnlsZlRvNkU5cS0zQzExWTF0Zk9vQTEwSm1XeEhXVXNRX29rTmJicWJTU2ExVGdVV0NENHFlTldDcDVRYS1fVTdNNnl0Z0FVcFBHRXVPaGNacEtKMkRMbmpzSXRYdD",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlE4UWZlU0ZlVnlsZlRvNkU5cS0zQzExWTF0Zk9vQTEwSm1XeEhXVXNRX29rTmJicWJTU2ExVGdVV0NENHFlTldDcDVRYS1fVTdNNnl0Z0FVcFBHRXVPaGNacEtKMkRMbmpzSXRYdDNLV0RhMnJiM3NlWXlINmYyZTZfMl9tU2s0eEFxTmRmM2E2VXQzUEU4d3J5cmxKOG5vbmNsampmMk13dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-013",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragrap",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-014",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Angola opens $45 million glass container plant - Glass International",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPUTNIRWhOYk50MjcteWRtWEU0RmN2LXFoRTcteWJjcmxRVkVINXNIdnBZaWtlUExHZ2pxZlF4YUs4bnNqQ195MElQd0lrdGZGV01URzFVYjU1MUN3ZDBDTGozVFUtVW9POFJsT2VFaF",
+    "sources": [
+      {
+        "name": "google_glass_industry",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUTNIRWhOYk50MjcteWRtWEU0RmN2LXFoRTcteWJjcmxRVkVINXNIdnBZaWtlUExHZ2pxZlF4YUs4bnNqQ195MElQd0lrdGZGV01URzFVYjU1MUN3ZDBDTGozVFUtVW9POFJsT2VFaFBYUWZ6TTRJamhUUVFLR1lFNlFmZWxHZGoxRTJ5QVBVZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-015",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "US Proposes New Tariffs: What It Means for the Glass Industry - USGlass Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3BfMG1VcnY4OVhkWmhQYnZneGh4OFhNRXFvNUhXNzk3TlpDdnpiYnVZd2xOZEo5X282Q0hHSmgyNEpWcGsxTDY3N2I1NDhzWktIRFJvRndXZU15X3VUcVlfZS00RW53dldLNGxnaX",
+    "sources": [
+      {
+        "name": "google_glass_industry",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3BfMG1VcnY4OVhkWmhQYnZneGh4OFhNRXFvNUhXNzk3TlpDdnpiYnVZd2xOZEo5X282Q0hHSmgyNEpWcGsxTDY3N2I1NDhzWktIRFJvRndXZU15X3VUcVlfZS00RW53dldLNGxnaXF1Z1ZMY09tVF9PMHBVT2ZhUTFrNjh4U3RJTElDRXFhZjloZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-016",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "construction_activity"
+    ],
+    "impact": "neutral",
+    "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/hcn4MWL0ZPGJNH1cGuQLJsVerrgpvQy88cwNnqwaKEw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MzA2NTQzLmpwZw==",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/tsmc-265b-investment-fifth-arizona-fab-plant/876609/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-017",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "construction_activity",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Data centers fueled a building boom. Now it’s a fight for capital.",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/PpAxy12CVvkhnD1GBMBGNsIlhCirJ8EV2kyQ1B_e3jk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwODc1MjU5LmpwZw==",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/data-centers-fueled-building-boom-now-a-fight-for-capital/876481/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-07-018",
+    "date": "2026-12-07",
+    "companies": [],
+    "topics": [
+      "construction_activity"
+    ],
+    "impact": "positive",
+    "title": "Construction projects move fast. Your cash and your spend need to keep up.",
+    "summary": "<p>Better-connected workflows can reduce manual reconciliation, improve financial visibility and help companies monitor project budgets.</p>",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/spons/construction-projects-move-fast-your-cash-and-your-spend-need-to-keep-up/875818/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-06-001",
     "date": "2026-12-06",
     "companies": [],
@@ -69,6 +417,175 @@
       {
         "name": "google_glass_industry",
         "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZG9taWN2aDR5Z3cwSzlVWGR1ZlpQeHB6SzRHc3RVVzYzQ2EySll1MmVscnNxUm84TldweUg2XzBwOWVkREp4dzNGam5BOGZVOXNIbmloTUh0X3ZHTVJkTzFCYlluYmxxN3QzVkJoS0FNYUNTRkZlZXhkSUR4Mm5ydFktbGk2b2ZGWUlYa25YLWlWNjFjVDBDSmJaU3FacXd0QmIwOFoyWl9QVmdFQVRESWVwaURFM2dESHVvcHFCakg3VVZQTnh4U1VRVl9Oa2hOTWtCTm5tRzN5WWEtMERzZGFRai1qMURrY3dCdUY0SFl2YkdrQV9R0gH8AUFVX3lxTE5Memw4bGRzOXRoR2tjWGZKS1RoWWcxalZFaC14TTlVVEg3UU1SQnMxeURDeEVLbmRBZVd1eHNyLV94ZndBc1BRZnBhZzV6ZEIwMHBDa3BJczlCdU4zV3RxV3doVkRQRVNyODdBT3daV2Fncm1FU284eXJYaUFMZ0VmQVRtc3NDSzVGbFVVeFowdDREbVFiSUpISFhsZG5hVFV2RjNEYkd3emxSaVVldHFIaGpKUGFWYXFsNkNXOGRLY3hPRldZU3JIR2ptS2I2dHhMWXM5V1dCUUw3TzZOUGlwNXRjQ2VjNWNRdjBGbjQySmNFM2xKMHByaGY1Uw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "owens_corning-2026-12-06-005",
+    "date": "2026-12-06",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (1OWC.MI) interactive stock chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOYkNGMjhXb0JMMWc2TlU3Q2tzNmRPeTRJS0VaTmRfdE1Ub3ZHMGhnc3ZhNkVIRDNiZkRJTGJ3bkpfTUdLUFVkbUVKckVUM3hJM2NkbXFMLUVianVxanc?oc=5\" target=\"_blank\">",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOYkNGMjhXb0JMMWc2TlU3Q2tzNmRPeTRJS0VaTmRfdE1Ub3ZHMGhnc3ZhNkVIRDNiZkRJTGJ3bkpfTUdLUFVkbUVKckVUM3hJM2NkbXFMLUVianVxanc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "owens_corning-2026-12-06-006",
+    "date": "2026-12-06",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (1OWC.MI) valuation measures and financial statistics - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBpNGdDdEdPY2huUDZiX1NJazlUZnR6MUpRZjEwbUlVNTlPRXg3TnRaN1V4eTRfeFBSVk5ZT2dpX1Q1ZEZYVEZ0NzFpQ0UzcF85N2xFMmVOS0tZMm04STJZRW11SVRuOHduUXc?oc=5\" ",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpNGdDdEdPY2huUDZiX1NJazlUZnR6MUpRZjEwbUlVNTlPRXg3TnRaN1V4eTRfeFBSVk5ZT2dpX1Q1ZEZYVEZ0NzFpQ0UzcF85N2xFMmVOS0tZMm04STJZRW11SVRuOHduUXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "owens_corning-2026-12-06-007",
+    "date": "2026-12-06",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (1OWC.MI) recent insider transactions - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBzMU81ZG5sZHQzWV9QbEtTZGxjek9Vc1lFYjRwZU5VSzBBdW5odU5hU0d5VE1fMnp2bEVjdWdRSVQ1dFVLSm9iR3ZTVC1MVFd5WVJlSC04Rk41YU9kbmhGNm1OSEp6UzBGOFhPVWd3WE",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzMU81ZG5sZHQzWV9QbEtTZGxjek9Vc1lFYjRwZU5VSzBBdW5odU5hU0d5VE1fMnp2bEVjdWdRSVQ1dFVLSm9iR3ZTVC1MVFd5WVJlSC04Rk41YU9kbmhGNm1OSEp6UzBGOFhPVWd3WEplZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "owens_corning-2026-12-06-008",
+    "date": "2026-12-06",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (1OWC.MI) balance sheet - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNUFjUG0ybzRVQ2l3eVE2VU0taGxOeHRsX0hlY2Q5bXdqT2xPSVl5N1Fudk9VWUY5TGxyakstMlh5YS1RcE83bEdOOUpsSWpWVzRNeTFsZzN3c2UyNGgzRjU1eDBZamNi?oc=5\" tar",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNUFjUG0ybzRVQ2l3eVE2VU0taGxOeHRsX0hlY2Q5bXdqT2xPSVl5N1Fudk9VWUY5TGxyakstMlh5YS1RcE83bEdOOUpsSWpWVzRNeTFsZzN3c2UyNGgzRjU1eDBZamNi?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "owens_corning-2026-12-06-009",
+    "date": "2026-12-06",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (1OWC.MI) income statement - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqX0poOVpPdjVQVkp6YXM0NUwwMEdfVGRNZHowWkVGNVROWG54dVNXenZiTDNBWTVYMGlubE9TVTVkNW96U3RvXzZRVzQ1b1YtcVU0UGdkZ1lKc3lueEdXdDFoYjg?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqX0poOVpPdjVQVkp6YXM0NUwwMEdfVGRNZHowWkVGNVROWG54dVNXenZiTDNBWTVYMGlubE9TVTVkNW96U3RvXzZRVzQ1b1YtcVU0UGdkZ1lKc3lueEdXdDFoYjg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "owens_corning-2026-12-06-010",
+    "date": "2026-12-06",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (1OWC.MI) analyst ratings, estimates and forecasts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GOVl1TUZxbzNmdnl2bmNId3pIeGV4WEFXdFRxc0lVZjgtUFNnTEVZdTVjbHlERDR1ZW5vUDE4UjRSUFQzZzVpdkJaNnJzVVd0Y1pVazRadjZPY2xTanktd3hB?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GOVl1TUZxbzNmdnl2bmNId3pIeGV4WEFXdFRxc0lVZjgtUFNnTEVZdTVjbHlERDR1ZW5vUDE4UjRSUFQzZzVpdkJaNnJzVVd0Y1pVazRadjZPY2xTanktd3hB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "owens_corning-2026-12-06-011",
+    "date": "2026-12-06",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (1OWC.MI) stock major holders - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE53cU0zMUU0TzNOa3FrNEQwdE5CVVJ0YW5DR2NpV1ZmTElrVncxQ0hwTzlGTXJFLXh3QTVkUVNxWW9JaFMwTXEtTEZ3dkVGTW5FZEFZVnFjc1YxWG5ta05NaQ?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53cU0zMUU0TzNOa3FrNEQwdE5CVVJ0YW5DR2NpV1ZmTElrVncxQ0hwTzlGTXJFLXh3QTVkUVNxWW9JaFMwTXEtTEZ3dkVGTW5FZEFZVnFjc1YxWG5ta05NaQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "owens_corning-2026-12-06-012",
+    "date": "2026-12-06",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (1OWC.MI) stock historical prices and data - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kT2d6UGtCdXpBUXhUaV8zazd1VVNLV2dhWkpHcVJtUzNxS0c2TnY1VzRPYmFpbHdXYndnUGtaNUMtcjd6RUZpS3plNWg0dm9iV1ZrLWhwRlY4MUI3Qmdhbw?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kT2d6UGtCdXpBUXhUaV8zazd1VVNLV2dhWkpHcVJtUzNxS0c2TnY1VzRPYmFpbHdXYndnUGtaNUMtcjd6RUZpS3plNWg0dm9iV1ZrLWhwRlY4MUI3Qmdhbw?oc=5",
         "type": "rss"
       }
     ]
@@ -225,6 +742,26 @@
       {
         "name": "au_optronics",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TVlhQcHhhNHYxS1FwOUFBMk1tZUdVS0VZS1dPVk5ucHQ3TEhSWGwyUEhrNFZKdWtOTVQ0cGtURDlvSkNRWk4xUmM0dk1xVGMwMDdvYUpKRkJjMk9lM0ZFcENXR2w4ZUtMNW1jeXFyd0U2QTg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "oi_glass-2026-12-05-009",
+    "date": "2026-12-05",
+    "companies": [
+      "oi_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "ROSEN, NATIONAL INVESTOR COUNSEL, Encourages O-I Glass, - GlobeNewswire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwJBVV95cUxNZlozNHB2b2lSZm1aWERlNTNuUlhjUS0zMGp0MWx1OGFwOVlYSFA2NXhsQ3RBVTVpR1lIeGVPVUJDV1ZkU2VVOGhvdmtpZmdIRGd0dXVibmpKVjc4OE5VQ0tkc2lVQzJuWWl0Z0dIR1",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNZlozNHB2b2lSZm1aWERlNTNuUlhjUS0zMGp0MWx1OGFwOVlYSFA2NXhsQ3RBVTVpR1lIeGVPVUJDV1ZkU2VVOGhvdmtpZmdIRGd0dXVibmpKVjc4OE5VQ0tkc2lVQzJuWWl0Z0dIR1NSd2NmZ2NEeGFDaE1JMWRPY2ppTVJTdVVudDF5cTJHd1dmcHRJWWw1V2tZNy0waExXTGpuaVVxOURvYTVMUzF5YmRZZTRxRWw2V0tFd2VyT2V6VlpJMWpMeVc1UWF1bUZoaDY4TTRhYy1NSE1HMkZ1OXFiU2VKbXItZEZ1QUdBZ2h0XzRHQmZ1WUEwZW05cHlGdnRuNlJ3YnpTYnptUFJmSDhpWFVvQlNnZDFnSzdGYWpEdXR0YXVSWnh6aVVsc1NPcEZQTllRVQ?oc=5",
         "type": "rss"
       }
     ]
@@ -656,6 +1193,128 @@
       {
         "name": "saint_gobain",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTTm9JZ29WY2J2M3NPR3VoRmVYQ3VLTWtWdDJZTUZLbE9JcVJqSkN1Z2lsdmF5TnUwMkpyQXdfeUFvOTl5MTExV0NGSlRyS3dlRkV6dTNjMFlCT0l3cEE5cUh1dkEzLTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "xinyi_glass-2026-12-04-023",
+    "date": "2026-12-04",
+    "companies": [
+      "xinyi_glass"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Glass Holdings Ltd (XI9.DU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YYlM4M3hIRWg3Nzd4WGx6Y0FwRWZIQWUybGxPVHowcEEzb3JyeG9SUlpmYmJUdko5V3NBcWFxM202ZzFheGV2SzJjQXJlbFU5dTJIdjFmcnVwekxtWE5yZndLUDU?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "xinyi_glass",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YYlM4M3hIRWg3Nzd4WGx6Y0FwRWZIQWUybGxPVHowcEEzb3JyeG9SUlpmYmJUdko5V3NBcWFxM202ZzFheGV2SzJjQXJlbFU5dTJIdjFmcnVwekxtWE5yZndLUDU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "xinyi_solar-2026-12-04-024",
+    "date": "2026-12-04",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Solar Holdings (13X) Stock News Today - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nUi1aSi1jaklzNC1yam9LSmhVUHRZNVBGMEhNMFVFRlJpZU5qaUtyVXhUMEJHd3lGZHFjTURqM0tRRkN2Y2Q3YXloREkwemdvdFh2MHB0cXlJMFJyN2c?oc=5\" target=\"_blank\">",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nUi1aSi1jaklzNC1yam9LSmhVUHRZNVBGMEhNMFVFRlJpZU5qaUtyVXhUMEJHd3lGZHFjTURqM0tRRkN2Y2Q3YXloREkwemdvdFh2MHB0cXlJMFJyN2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "oi_glass-2026-12-04-025",
+    "date": "2026-12-04",
+    "companies": [
+      "oi_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "O-I Glass Inc (2WZ.MU) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WG94SkpnNHVfVHAweEttQjhuWGNQUzh3RVF6T2lxVTd6cTBIS1NlLXJQNjluLXpvMGFvZ1RBa0UyN2NyQ2pIdi1peERhdFg4SW5oUVFMN3ppeVpzRktiSHdaR0U?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WG94SkpnNHVfVHAweEttQjhuWGNQUzh3RVF6T2lxVTd6cTBIS1NlLXJQNjluLXpvMGFvZ1RBa0UyN2NyQ2pIdi1peERhdFg4SW5oUVFMN3ppeVpzRktiSHdaR0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "flat_glass-2026-12-04-026",
+    "date": "2026-12-04",
+    "companies": [
+      "flat_glass"
+    ],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Flat Glass Group Co., Ltd. (FGSGF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRY3BXd2ZkS2FncV9sU1JzdHZnZlJRcDYxNXVDMEFmTGFGbEludFhkajhzMXlvVmtHakFXVXkwbVhqUVd4UGVMOTdWcmlOR0NreVVxYjVIMGFmVGQ3UEx1cXJn?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "flat_glass",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRY3BXd2ZkS2FncV9sU1JzdHZnZlJRcDYxNXVDMEFmTGFGbEludFhkajhzMXlvVmtHakFXVXkwbVhqUVd4UGVMOTdWcmlOR0NreVVxYjVIMGFmVGQ3UEx1cXJn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "flat_glass-2026-12-04-027",
+    "date": "2026-12-04",
+    "companies": [
+      "flat_glass"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Flat Glass Group Co., Ltd. (FGSGF) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TT1FNWkpoanRhblBUQzR1Q0NuMGxZTmN4YXp1dlQteExaamtRdzdlNmV6ajBNVlFKNEtrUzZlLW1qQUxnMVlqUl9oNVEwRFVzQm03ZGMxU2dVWk9IRTFXV2hn?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "flat_glass",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TT1FNWkpoanRhblBUQzR1Q0NuMGxZTmN4YXp1dlQteExaamtRdzdlNmV6ajBNVlFKNEtrUzZlLW1qQUxnMVlqUl9oNVEwRFVzQm03ZGMxU2dVWk9IRTFXV2hn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "flat_glass-2026-12-04-028",
+    "date": "2026-12-04",
+    "companies": [
+      "flat_glass"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Flat Glass Group Co., Ltd. (FGSGF) stock price, news, quote and history - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4MW9rdTZ5WmN6WFZ6dTAtaGc3akpHbktlazBIMGVJamFfR0t0bF9QMjhPOXd4RHBscV9tTFBtRTdubm1waXRpN0VscEh5QjcxSGJWVUhoVXlfZzlqeG8xWjVB?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "flat_glass",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4MW9rdTZ5WmN6WFZ6dTAtaGc3akpHbktlazBIMGVJamFfR0t0bF9QMjhPOXd4RHBscV9tTFBtRTdubm1waXRpN0VscEh5QjcxSGJWVUhoVXlfZzlqeG8xWjVB?oc=5",
         "type": "rss"
       }
     ]
@@ -1243,6 +1902,24 @@
       {
         "name": "longi",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qcW9PWEFZNndlYzJGVldfRTd1VTA1U0ZpMlhNZlE2dmxWQVVIQk1xZ0szOTBTNjJyUndSRVFDMnZlYVNXamtqRjF6dW9SZkZTMnRQQV9KZDc3aVJFYW9IR1lR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-031",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Major Auto Supplier Agrees to Pay $400,000, Hire 13 New Safety Workers After Injury - Industrial Equipment News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQUEhtR2NucnRzZWttSWRlMVEyMmVrdkhkLUthNDFreUIxLWtUWkllRzRRX3VXb2wwbkZfWmlETjhSWGpnOUFUdWtUVHg5ZFYtZjcyRi1PS0hPWElWNU1uNTVtbmZNRERZSkR3Q29HVz",
+    "sources": [
+      {
+        "name": "fuyao",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUEhtR2NucnRzZWttSWRlMVEyMmVrdkhkLUthNDFreUIxLWtUWkllRzRRX3VXb2wwbkZfWmlETjhSWGpnOUFUdWtUVHg5ZFYtZjcyRi1PS0hPWElWNU1uNTVtbmZNRERZSkR3Q29HVzE1RDZnZXZTZ1dZWjc3NGZvVHNZU2EyaXVWZWlLNk5UT3F1VzhUYml5cDJ2d3R1dHZRQkQ1aEFGbmJUMXpjb0F1UUFHT3RSZVF0dW9HSmtB?oc=5",
         "type": "rss"
       }
     ]
