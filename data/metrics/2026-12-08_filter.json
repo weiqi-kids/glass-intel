@@ -1,0 +1,16 @@
+{
+  "total_raw": 418,
+  "dup_title": 180,
+  "no_date": 0,
+  "too_old": 163,
+  "gate1_fail": 31,
+  "gate2_fail": 13,
+  "passed": 31,
+  "gate2_samples": [
+    "Tata Magadi plunges into losses after suspension of operations - Business Daily",
+    "Solvay Secures 570,000 Carbon Credits as Green River Cuts Methane Emissions - ChemAnalyst",
+    "Owens Corning (1OWC.MI) options chain - Yahoo Finance UK",
+    "Xinyi Solar Holdings Ltd (13X.HA) Seasonal returns chart - Yahoo Finance UK",
+    "Fuyao Glass Industry Group Co., Ltd. (600660.SS) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
