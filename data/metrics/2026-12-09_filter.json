@@ -1,0 +1,16 @@
+{
+  "total_raw": 438,
+  "dup_title": 186,
+  "no_date": 0,
+  "too_old": 174,
+  "gate1_fail": 34,
+  "gate2_fail": 14,
+  "passed": 30,
+  "gate2_samples": [
+    "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - CXOToday.com",
+    "Tata Magadi plunges into losses after suspension of operations - Business Daily",
+    "Owens Corning pressed by activist to focus on roofing, explore sale - Homepros",
+    "[News] AGC to Exhibit at CES 2027 - LEDinside",
+    "Saint-Gobain India to buy more solar, wind from CleanMax - Renewables Now"
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:14:59.170609Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "owens_corning-2026-12-09-005",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Owens Corning Pushed by Activist Ancora for Review, Sale - Bloomberg",
+      "companies": [
+        "owens_corning",
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGlKczB0bzQ2ZkNVNzQyaGJzZVJLZDM4cnBER0FFVFZzYkVHSktZeGY5LVl3bHZ5T2xDMmdVaHZHODFiRnZDTnE0VnpsWmM0T0lLOW5RTGZXYjhkTU5ETmlQUWREMjFqeExZYzZ3Q3pWTEFKX3hSWEVaakJHX21mbWRPeEhyT3BHcUt1TzJMVWVxaGYwRE9IVjFWeW9ZaVhweVN3UVIxdkJoMHdLbDUyN0RGVEU?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "owens_corning-2026-12-09-006",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Owens Corning gains after activist Ancora discloses stake, pushes for sale (update) - Seeking Alpha",
+      "companies": [
+        "owens_corning",
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjZpOFhpUTJQUXA0bnJob1hwdGZ1MlBzX1pzMUFwREY4Y1FtSVcyX0xab2VLWWsycTBTaU1VV29UWEpIWHN1UnZHY2tocUZmYXdaQkF5Ni1XdGxaQW15Q2N1Uk5mZlhHYmhCVjl2Z19nOHczMkY1Zlc4T2hFUzRNMDNaRmhzbEJ6MmkyTTh4Zlo5TzVwVmdnUHRvZ2d6RTdCcGxMMWE1NDMyZ3Uya2FnTg?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "owens_corning-2026-12-09-009",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Deutsche Bank Raises Price Target on Owens Corning to $165 From $134, Keeps Buy Rating - marketscreener.com",
+      "companies": [
+        "owens_corning",
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMXROV1VPQ0JYZ3l1YTJIemV0X2xrTmdINnYwVEh0X2VyeHVpOEVCZ3pTZkZxNk9CR0FXdXQ4R2ZjeDF5bWJNUEpVZXpodzMwZXZyd3dKWWtKbGdXeXhiMkFtNGhxaTVINFRKRHJQLXhLa3pGczRTUEo1R3pweUpfa3NTeExBdDIycDNSdHJ3Zy00Vms1NnhDaHNpNHhORlc5d0p0U014Vk54MjZINXJORzJsb0h3Y1c0eG9NeFB4MTFYaHFxVHRQdVRraERCbWNMNUE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "tata_chemicals-2026-12-09-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tata Chemicals launches myWOW HR platform across five countries - Manufacturing Today India",
+      "companies": [
+        "tata_chemicals"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2FLZlJ6cndieTFnMjBXdWRyZ2FiTmQ2cnZuWEhDWFZrcnVqVVVGSWZUUVN0NmpucDZJcFVrcjAtelFXY3ZQMGx4NUxVa0haR1JyWG1WWFFFZm9JWTFheFNhRm9xdzNTaldxX25Ycl9oZzFwcm4xcWVjR3pka3BCc1FSczY0NnE4LTZUeVA2U3RnY3lROHpVUFRnNVJmVmJOQUhSNFF3?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "corning-2026-12-09-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Wells Fargo maintains Owens-Corning at Overweight, raises price target to $144 from $133 - TradingView",
+      "companies": [
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOamN4Yy1TMV83MlpVRmpqWEZWamJacDhMbGlad1Vtc1JRQnJlMVhHUmlDUExiQ1dZeUpEc2hMSjRvNVh4QmUzY3pBMHgySktiR05IeWpzNzduNWlzdkF3NFdrWkxNS2NKTWlzVXVpZ1kycTJBSlk3VTdjZ0sxVFd0NTNwblRabDQzX0pVLTVfRV9IUURXR0tYVDVHLXJjTTlvb3dSUkh6NVdOZTF1YjJYWWhzWVBVcXQzaFAxM1VXTmphWHJwZ09nUTBDM0VhQnhXTWNUVXFuLTV0YS1sc2lPbQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.04,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "construction_activity": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "corning",
+      "to": "owens_corning",
+      "relation": "co_mention",
+      "co_mention_count": 6,
+      "topics": [
+        "earnings",
+        "inventory"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 22,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 20,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "corning",
+        "count": 7
+      },
+      {
+        "id": "owens_corning",
+        "count": 6
+      },
+      {
+        "id": "tata_chemicals",
+        "count": 3
+      },
+      {
+        "id": "first_solar",
+        "count": 3
+      },
+      {
+        "id": "saint_gobain",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 12
+      },
+      {
+        "id": "inventory",
+        "count": 5
+      },
+      {
+        "id": "construction_activity",
+        "count": 2
+      },
+      {
+        "id": "capacity",
+        "count": 1
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 438,
+    "dup_title": 186,
+    "too_old": 174,
+    "gate1_blocked": 34,
+    "gate2_blocked": 14,
+    "passed": 30,
+    "pass_rate": "11.9%",
+    "gate2_block_rate": "5.6%",
+    "gate2_samples": [
+      "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - CXOToday.com",
+      "Tata Magadi plunges into losses after suspension of operations - Business Daily",
+      "Owens Corning pressed by activist to focus on roofing, explore sale - Homepros",
+      "[News] AGC to Exhibit at CES 2027 - LEDinside",
+      "Saint-Gobain India to buy more solar, wind from CleanMax - Renewables Now"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 22 則事件，焦點為康寧、Owens Corning、塔塔化工相關動態：「Owens Corning Pushed by Activist Ancora for Review, Sale ...」。主要關注主題為財報、庫存、建築活動，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Owens Corning Pushed by Activist Ancora for Review, Sale - Bloomberg（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Owens Corning gains after activist Ancora discloses stake, pushes for sale (u...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "庫存話題出現 5 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
