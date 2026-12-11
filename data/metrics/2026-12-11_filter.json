@@ -1,0 +1,16 @@
+{
+  "total_raw": 435,
+  "dup_title": 176,
+  "no_date": 0,
+  "too_old": 172,
+  "gate1_fail": 32,
+  "gate2_fail": 18,
+  "passed": 37,
+  "gate2_samples": [
+    "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People ",
+    "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - CXOToday.com",
+    "Owens Corning Is Maintained at Overweight by Barclays - Moomoo",
+    "Owens Corning pressed by activist to focus on roofing, explore sale - Homepros",
+    "Owens Corning (O5Q.F) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

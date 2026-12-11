@@ -1,5 +1,592 @@
 [
   {
+    "id": "unknown-2026-12-11-001",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "10 Clean Tech Companies to Know - Built In",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HRzhoVF9tVy16ampNcWFVeldsY1I2c055Q1d0OW40bGtkdF9ia0JwZnQ1ak5tME8zZTRobHpqdVUwbS1ueFowRF9KWEx0VlczRXpSRUplTmtGQ3MwbHkzQXUxUQ?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HRzhoVF9tVy16ampNcWFVeldsY1I2c055Q1d0OW40bGtkdF9ia0JwZnQ1ak5tME8zZTRobHpqdVUwbS1ueFowRF9KWEx0VlczRXpSRUplTmtGQ3MwbHkzQXUxUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-10-001",
+    "date": "2026-12-10",
+    "companies": [
+      "corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Barclays maintains Owens-Corning at Overweight, raises price target to $150 from $140 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYUNSejhheG1iazJZNlFJeklydkkxWXZfN1k5TUhkTmNzdzUzYTU1Si1xS01JVVZCVHpjcXBjUGJ1aGdPakpWODZEMENXWi1RLWZ2NWdpUXdpZWdWNUZ4b1A3aVVyTmZnQzNNSGJxbT",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYUNSejhheG1iazJZNlFJeklydkkxWXZfN1k5TUhkTmNzdzUzYTU1Si1xS01JVVZCVHpjcXBjUGJ1aGdPakpWODZEMENXWi1RLWZ2NWdpUXdpZWdWNUZ4b1A3aVVyTmZnQzNNSGJxbTVadFBRbUxPNEJmMVZmb3czS3J5bVpNek1XZEtiWW5MT1pncnVZYmxwUXpGY2xCQWtSTTdDU1dfVUF6dVF6amc2dmt5alJLc0FDRmFaNjhESXh0dXdVS1VyQUtQckZaMlVfUjdRR2dhVk1QQlZp?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-10-002",
+    "date": "2026-12-10",
+    "companies": [
+      "corning",
+      "owens_corning"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Owens Corning: A Strong Investment Case Beyond Buyout Potential - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjd6UVlPLUdEV040SU9sUHZMSTJDWlFyTUZXRlZmUDE1cktqTlUzSW5xdHlGazhwRXY2Z1FKZjBTVkc5d3ZXVTZUSXR0cGVTRU5aSEV3SVMwbTdRRTBPd2dheVZ2bU54aFBLWG1DcV",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjd6UVlPLUdEV040SU9sUHZMSTJDWlFyTUZXRlZmUDE1cktqTlUzSW5xdHlGazhwRXY2Z1FKZjBTVkc5d3ZXVTZUSXR0cGVTRU5aSEV3SVMwbTdRRTBPd2dheVZ2bU54aFBLWG1DcVFWcDF4aGQzOS0zVFRYTXlSVUtULURRMm5RcGhEeURQdWVGakJYaUY4ekw5S1BHZHI2TnQxWU53?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "taiwan_glass-2026-12-10-003",
+    "date": "2026-12-10",
+    "companies": [
+      "taiwan_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan Glass Industry Unit Buys 65 Million Yuan Structured Deposit Product - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2hxR2Q2SWx3VXdVUldCMTRXX0k1U3pHdUFTNExiLXpXUnl6WEhTdVQ0X3FiQTQ2RW9sMWkzaTRYeGo5em5INDhnV1dFSWdzZ0tOZlhnQWdkOGQ4UWpXbUtLSWFpblYwb2VuckNhNG",
+    "sources": [
+      {
+        "name": "taiwan_glass",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2hxR2Q2SWx3VXdVUldCMTRXX0k1U3pHdUFTNExiLXpXUnl6WEhTdVQ0X3FiQTQ2RW9sMWkzaTRYeGo5em5INDhnV1dFSWdzZ0tOZlhnQWdkOGQ4UWpXbUtLSWFpblYwb2VuckNhNGlfUjB5d1BJRlZUUDVaeFhNa3JFNXRYU3QxbzFsU0lROGg3WG01OUdhYThBRDRUaVAxcTktRk5rVmVRWmNnWndjUlB1QTdxS05rX1ROQ245MDdHWi0td2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "taiwan_glass-2026-12-10-004",
+    "date": "2026-12-10",
+    "companies": [
+      "taiwan_glass"
+    ],
+    "topics": [
+      "glass_fiber_electronics",
+      "capacity",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "[Taiwan Glass Ind. FY2026 Q3 Earnings Call] Fiberglass Cloth Revenue Share Soars to 48%; November Revenue Up 57.6% Year-on-Year; New Bengbu Furnace to Start Production in 2028, Doubling Capacity - finance.biggo.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE0ySU1PWHEtTG5ZRUp2Z3d5dHVfeWo4YmJSUGJFXy1iSWdpMFZISlQwbkFMeHkyQ3EzV1B4OHo1LTVlcVRvUTczZ1BFVzZ2YkNKY0lHMmw1TXJuaVBLaUI3c1NR?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "taiwan_glass",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0ySU1PWHEtTG5ZRUp2Z3d5dHVfeWo4YmJSUGJFXy1iSWdpMFZISlQwbkFMeHkyQ3EzV1B4OHo1LTVlcVRvUTczZ1BFVzZ2YkNKY0lHMmw1TXJuaVBLaUI3c1NR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "taiwan_glass-2026-12-10-005",
+    "date": "2026-12-10",
+    "companies": [
+      "taiwan_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Taiwan Glass November Revenue Hits Record NT$5.683 Billion as Foreign Investors Turn Net Buyers, Shares Lock at Limit-Up - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1RVUdjOUpBMFVsMW9kTWZkMXRDa2FfQVM5WjBJZ3g0ZkhmQ3JxU2xjOXdVSXhxTmxnaThDNnZHbjNDNWJXeE94TlJ0QXdLVFhERG5oc1p0Vm1wQkNvT1U0T3JuSDFWcjRtR1VLQnBjME",
+    "sources": [
+      {
+        "name": "taiwan_glass",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RVUdjOUpBMFVsMW9kTWZkMXRDa2FfQVM5WjBJZ3g0ZkhmQ3JxU2xjOXdVSXhxTmxnaThDNnZHbjNDNWJXeE94TlJ0QXdLVFhERG5oc1p0Vm1wQkNvT1U0T3JuSDFWcjRtR1VLQnBjMEg4RFd6R0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "agc-2026-12-10-006",
+    "date": "2026-12-10",
+    "companies": [
+      "agc"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "AGC Inc. - President And CEO Hirai To Become Director And Chairman - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWRzaU1SeEwtdGdoS20yVEl5NjlUajAyRXVCSmtQcDNWZlFDa2dVd3NlNDNrWjdvbUVLQ3psZk9SVGtIcEpIWURpNVhyeFJGbjl3TWRFNjJrV0hXZUl2WElVWUE2clBQZUR4azFVRD",
+    "sources": [
+      {
+        "name": "agc",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWRzaU1SeEwtdGdoS20yVEl5NjlUajAyRXVCSmtQcDNWZlFDa2dVd3NlNDNrWjdvbUVLQ3psZk9SVGtIcEpIWURpNVhyeFJGbjl3TWRFNjJrV0hXZUl2WElVWUE2clBQZUR4azFVRDBrbjJ1dFI2ZDV1M1JlRnFqV2NhYm5fc2FqeDNIOVBzTFBUNEs0c0RVdjh5MUFJcVJHTndDVlYzRHFxSFlHb1c0NVZzeGkxUHUzcTdJbFRncTBrZ2QyRzhKNXZndDNVQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-10-007",
+    "date": "2026-12-10",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Linklaters Advises Saint-Gobain On €728M Divestment - Law360",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mNE9uWVNXaDdBRjF2bm9QX1o4TjdTUTU4eDgwbmxIaVlNTGNrQ1JXLXZRV09ONXhWOVRLRk9zVUhrcTdmSGs3dFRjdTBEdUNNM2IyOEtn0gFWQVVfeXFMTmY0T25ZU1doN0FGMXZub1",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mNE9uWVNXaDdBRjF2bm9QX1o4TjdTUTU4eDgwbmxIaVlNTGNrQ1JXLXZRV09ONXhWOVRLRk9zVUhrcTdmSGs3dFRjdTBEdUNNM2IyOEtn0gFWQVVfeXFMTmY0T25ZU1doN0FGMXZub1BfWjhON1NRNTh4ODBubEhpWU1MY2tDUlctdlFXT041eFY5VEtGT3NVSGtxN2ZIazd0VGN1MER1Q00zYjI4S2c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-10-008",
+    "date": "2026-12-10",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "construction_activity",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Saint-Gobain to Sell Building Materials Business in Nordics, Baltics for EUR728 Million - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQay13Z3JqT05MN1BKMW9JaUY5OEREbHoySkdrTXdld0Z4QnRQbTFpQS1rajdZeFpVejQtRVpycG0waV9XbTlVTWpTWnpsSlcwV3kxS1k3b1RmTXBrZ09BakNPcHp0YlIyeXdTNk1nWm",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQay13Z3JqT05MN1BKMW9JaUY5OEREbHoySkdrTXdld0Z4QnRQbTFpQS1rajdZeFpVejQtRVpycG0waV9XbTlVTWpTWnpsSlcwV3kxS1k3b1RmTXBrZ09BakNPcHp0YlIyeXdTNk1nWmdGMkdNd1NjZDhUQXlMTlhkT1I3WVpiOUs5ZFcxYlN6ZlZEbnppZHViRGRaZFlMM0RHUkVEcjVMVFdKTi00QTMzcWxBbC1UaUtIQ1RFT0JmTDk1NTg3OEY5b0NhcmFtSGhlUV9SRUtR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-10-009",
+    "date": "2026-12-10",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "French firm Saint-Gobain, Bengaluru Airport City to open a lab for sustainable urbanism - The Hindu",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ1NJM1hoQkxjTnNBRDVOX2Q5M202amJrOXQ1cVBPLTZMSDlQMGFhLVpjRzY0RkJqdzNzcGVpMi1xUy1HQ0czNXFtOGN5ZjlxM1loZ3I3NVkyWUFCdXpNR2ZzTWVGMm9YYjN0dmp6MW",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ1NJM1hoQkxjTnNBRDVOX2Q5M202amJrOXQ1cVBPLTZMSDlQMGFhLVpjRzY0RkJqdzNzcGVpMi1xUy1HQ0czNXFtOGN5ZjlxM1loZ3I3NVkyWUFCdXpNR2ZzTWVGMm9YYjN0dmp6MWhFX1FkVVVOc2MzVzdmSXA4X0VIeDNQTU81R2k3bExFaGdqZ0RQY2ZodUJBTHFCRElXQU42cG03NXZ6bnRzYVpuUFZjMnpvdkpFb0kyYWxhVkNEUUZNTUh0TTlMOUZuYzg3UjV1NHF5M2JFSmFuVlhkMFVsUy1RNEpK0gHvAUFVX3lxTE1xbTZOZG0tTXhwcld1bFdjdzBaaGNWX094b1pWMXJuWDhGeExkcjJENVFRRzJURHN0b0QzdFhsQmEzUldqQlVld1prSGdHekVZVW5iWkR4UzdIY3NhMDRGX3dCYnFTQWxiQTYyNnRfdEhFdFJwZEJ1WjFKZHNWUE9BZGZraUppbUg3RS13bzQ0X0U4SmxyU2NDWUZpek1weTM0V3poa19HZV9sUDJtUkhlVVlxX3d2NzdGMzBaRzI5alhvcjBlSzN2WjhzQVlBRU1hb2dnVWN4a1lxYlVjMkllYndvNk41N0t1VEU0Zl9J?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-10-010",
+    "date": "2026-12-10",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Saint-Gobain : RBC reiterates its Neutral rating - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmp3b042N1k0bm1zQ0wzTzNGTlZTSWlZaC1LUXdLSURPcV8zOUNST1lpNEdUdm11azZNOXh6YzVHVmg4ZDlYQ296dERPLTlMYTNycmIzU1dNZS1zNW8wVkZlaFllNWdFZ0FYSnFhVU",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmp3b042N1k0bm1zQ0wzTzNGTlZTSWlZaC1LUXdLSURPcV8zOUNST1lpNEdUdm11azZNOXh6YzVHVmg4ZDlYQ296dERPLTlMYTNycmIzU1dNZS1zNW8wVkZlaFllNWdFZ0FYSnFhVUhlc2VFNXJsN0dMazdFNVB4MGZaTVRyYVNfQUgxR1h0R2lpM1VxQnlDM3lQLUtjWWFU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-10-011",
+    "date": "2026-12-10",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Saint-Gobain to sell its Northern European distribution business for €728 million - Entrevue.fr",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpkQW1sTmFid1lZek51VUJPTDlITk55M0VSQkxlOHIzcXBRSHlxQ1hHS1NHTjB2SVV6THJta0pMYmRMN1V5NDFZWTZ2OFB5dUtmLXF1SjltZnJPNWpydGg1aDdDMW91ZkJ6Vkc0MV",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpkQW1sTmFid1lZek51VUJPTDlITk55M0VSQkxlOHIzcXBRSHlxQ1hHS1NHTjB2SVV6THJta0pMYmRMN1V5NDFZWTZ2OFB5dUtmLXF1SjltZnJPNWpydGg1aDdDMW91ZkJ6Vkc0MVB5TS1SaFhuWTFtVWpTOFhSMmQwTkJtM1lkT1dXaUZIMUU3Vk9BQzR5WjByU0dmd2FnN21BTVVTd28wVnpGQWEw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-012",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Are Options Traders Betting on a Big Move in OI Glass Stock? - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTU9ldVZYamZZZkFjTEdMR0hDR0VXWU9WRUIzejFPcEh4UVlTQ0M0LXdLQ28yV0xIdzgyeGpQTFN1ZkFFMVMyT3ZCRjR2WUNvTEgybG5BSUFieW5TM3N0QzU0aDFhNmozTFpRT2N5M0",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTU9ldVZYamZZZkFjTEdMR0hDR0VXWU9WRUIzejFPcEh4UVlTQ0M0LXdLQ28yV0xIdzgyeGpQTFN1ZkFFMVMyT3ZCRjR2WUNvTEgybG5BSUFieW5TM3N0QzU0aDFhNmozTFpRT2N5M0lEZkRKZzdlZElXNHU0NmVsMlh0OHF4QXFB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "oi_glass-2026-12-10-013",
+    "date": "2026-12-10",
+    "companies": [
+      "oi_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "O-I Glass, Inc. (OI) Appoints Sean Fallmann to Its Board - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnE0UmpKZ1RWZlpHdHZOVlZscVVQc3U5alRIOTdYaXJJZHpjS3diSFMtcDR4UVdkRHpwaVRuQ2MwcEJCRXF6N1dkUkVTakZ4VFF6MmpnWDYzREdCREgyc0VNSUtGRjdacDBGT0F4SF",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnE0UmpKZ1RWZlpHdHZOVlZscVVQc3U5alRIOTdYaXJJZHpjS3diSFMtcDR4UVdkRHpwaVRuQ2MwcEJCRXF6N1dkUkVTakZ4VFF6MmpnWDYzREdCREgyc0VNSUtGRjdacDBGT0F4SF9lWHV6T1B3cXRYVXpqMTVLRm04MGkycWdqZk82blE4SkNWdE5zTVRNcXhnTW9BU1NOQWdrdWt2a2N1NFVoc1hnUkZiakU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "oi_glass-2026-12-10-014",
+    "date": "2026-12-10",
+    "companies": [
+      "oi_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "O-I Glass Appoints Former Altium Packaging CEO Sean Fallmann to Board of Directors - citybiz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWpVc185dnBxVF9Vb2dnQnJTdTBVeDBRVTVrNDNtakswYklaSVVyWGRCQ3J2M0VtamFaR0ZjeHZYeFFBb2hhdktxYkZEVW1fZVJqWDA2bXUya1RiYnVncUpxYkdvakFlaGZxZjRQcG",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWpVc185dnBxVF9Vb2dnQnJTdTBVeDBRVTVrNDNtakswYklaSVVyWGRCQ3J2M0VtamFaR0ZjeHZYeFFBb2hhdktxYkZEVW1fZVJqWDA2bXUya1RiYnVncUpxYkdvakFlaGZxZjRQcGxqSjc2QkhRNHQtS3Q2c1Rqa0JQelp1eEJTb085ckNvd2phaTVvcVZMNV84aVpiclFDTHJubnRpdl91ZW93NlA1VTJJWXNxQWhHM1AyaG5R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "oi_glass-2026-12-10-015",
+    "date": "2026-12-10",
+    "companies": [
+      "oi_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "O-I Glass names former Altium Packaging CEO to its board - StreetInsider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzN1WkFTaUQ2X2xMTENPcmUzdHpJWWN4dUhmOE1jZ2xlYTlhbW1XQi1wdE8tcWZSbDh3WmZTd1ByY3AzVnprZ1NEMGFnbk9pZlRUdVlQN0FWdVZvRTh6eUQ0bUwtUDFOSnpsTV9fM1",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzN1WkFTaUQ2X2xMTENPcmUzdHpJWWN4dUhmOE1jZ2xlYTlhbW1XQi1wdE8tcWZSbDh3WmZTd1ByY3AzVnprZ1NEMGFnbk9pZlRUdVlQN0FWdVZvRTh6eUQ0bUwtUDFOSnpsTV9fM1dsSUdFZ3dmc1hQY2dnTjI5SjZPNEpBNzQzcTdwT2trU2pfTVM3ZUIxQUtHZ2swOE9pYVVtcDlGWTVsSDl5V25SRnZvRXQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "oi_glass-2026-12-10-016",
+    "date": "2026-12-10",
+    "companies": [
+      "oi_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "O-I Glass Appoints Sean Fallmann to Board of Directors - GlobeNewswire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNWF82WGl5alhrMnpnODQzOExSa1FETUZxYlY0UFpyaERkUkZ2b0Q3SlJTOFFWUTRZXzVtMUpNWTR2bTlFVnVUbzJIV3JLd0Z4OUhDUldSeGw5RHRtSjBMRjVnNHdYaWMyZnFVS29lU2",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWF82WGl5alhrMnpnODQzOExSa1FETUZxYlY0UFpyaERkUkZ2b0Q3SlJTOFFWUTRZXzVtMUpNWTR2bTlFVnVUbzJIV3JLd0Z4OUhDUldSeGw5RHRtSjBMRjVnNHdYaWMyZnFVS29lU2FRN1FPZjVpNk1SMkZpUnZKU181ZzhsNXpITHNYd3B4NHBmVmI3OHVlRlN6M2NGeW55ZnhMNFl3amgyN3FHREVnMXh2czdIT1I2a0JvczdiNDIzekpF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "oi_glass-2026-12-10-017",
+    "date": "2026-12-10",
+    "companies": [
+      "oi_glass"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "OI EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds O-I Glass (NYSE: OI) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026 - PR Newswire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwJBVV95cUxOVjhBVklfNTV0ZzJZZ1ZkQ0JRQTBXbUxGbjV1dF9kVlVjdEpxd01Wc2c0UHozVnJrNjdmdEZKdEVienRUeHVCblJXQ2UwTkgyZ1Z2ZkVWNFlBU2xmTzEzeDZJclA2ekZ4YXAzaXQ5Ti",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOVjhBVklfNTV0ZzJZZ1ZkQ0JRQTBXbUxGbjV1dF9kVlVjdEpxd01Wc2c0UHozVnJrNjdmdEZKdEVienRUeHVCblJXQ2UwTkgyZ1Z2ZkVWNFlBU2xmTzEzeDZJclA2ekZ4YXAzaXQ5Ti1rbFRsQ0VTenBTcUdLb2YxLWNpazg1TVVXaXJ1MW9DY3JFQ2hVaG1iWWxNSnktbXE1N1BHU3N4OVZQQjF6a2htSVF1ZFNNcUpndXI0MEFuZXd1OGJicV9XLWxfZ3FaSm5CbndqYmRvdUxhSkVvb2g1dHpRZU9wbGE1dnVqY3c5N0ZUOXYzaDF6YklQSTd0eW43UnJpUzdadDhDUE15eUlGZGVzZXRHYUdRYXJiSXRnQll1MjRESjhF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "oi_glass-2026-12-10-018",
+    "date": "2026-12-10",
+    "companies": [
+      "oi_glass"
+    ],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "O-I Glass, Inc. /DE/ Initial Statement of Beneficial Ownership - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ3dnbk5NT2NMNWs1bW9xd1R1dFdpbGtzZDJtUzN0cWxFeTNMYVR4dFY1ckJ5ZFpEc2FpeWlMaHh1RDFwZUJLLWFmMThLdVg3WGI4YmlQTXBGblVqaER0MzVrQmJxNmxmcERwOG5HSU",
+    "sources": [
+      {
+        "name": "oi_glass",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ3dnbk5NT2NMNWs1bW9xd1R1dFdpbGtzZDJtUzN0cWxFeTNMYVR4dFY1ckJ5ZFpEc2FpeWlMaHh1RDFwZUJLLWFmMThLdVg3WGI4YmlQTXBGblVqaER0MzVrQmJxNmxmcERwOG5HSU9aM096ckVoX28xOXJNejc2dUZwT296SVBoeWZZTVAtWG5YU2NfTjluR2FuRWkxY3FWZkI1cHlHeV9KMUpGVVRhUS1NUnVtV0g1RVFjNHpPdXdfMnM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-12-10-019",
+    "date": "2026-12-10",
+    "companies": [
+      "longi"
+    ],
+    "topics": [
+      "capacity",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "After Solar Capacity Overtakes Coal in China, LONGi's Li Zhenguo Says Solar-Storage Integration Is the Only Way Forward - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5tMzBrQ1dQd2REblR1eWFoWmNFVWVZeFplUEtBZ0pwUV9Jbkl2V3ZicXJSYTMtaVZqN1ZXMGxuNkFwWk15b0F3S1pVZE85dmtGNjBZRDQzUkxPQ094elpxQzdYalhIeW54VWFmdFRTel",
+    "sources": [
+      {
+        "name": "longi",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tMzBrQ1dQd2REblR1eWFoWmNFVWVZeFplUEtBZ0pwUV9Jbkl2V3ZicXJSYTMtaVZqN1ZXMGxuNkFwWk15b0F3S1pVZE85dmtGNjBZRDQzUkxPQ094elpxQzdYalhIeW54VWFmdFRTelpwTG1EVXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "first_solar-2026-12-10-020",
+    "date": "2026-12-10",
+    "companies": [
+      "first_solar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "First Solar (FSLR) Is Considered a Good Investment by Brokers: Is That True? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOb25GVUpzclZXYWpHNHk3WnRlQ1Z5YVgxSS10TmVPYVdLQlRmYWxqVG5SVDRHRWlJdEZtci1KWFZhM0d2T18yRUtHbnVNQXFydVl1VWs3VGFwWjNXOTdWNi1ITk1mU01naFgtSzFRWk",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb25GVUpzclZXYWpHNHk3WnRlQ1Z5YVgxSS10TmVPYVdLQlRmYWxqVG5SVDRHRWlJdEZtci1KWFZhM0d2T18yRUtHbnVNQXFydVl1VWs3VGFwWjNXOTdWNi1ITk1mU01naFgtSzFRWkNXQXAzMDJ3OU5lalgxaUp3MXI1THI1Ti1XcG1uenZRTDRhRW5aWkFpM05uQUJCZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "first_solar-2026-12-10-021",
+    "date": "2026-12-10",
+    "companies": [
+      "first_solar"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Is There A Risk Hiding In First Solar Stock’s Results? - Trefis",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQakpnS0ZhWXBwVFBrempMVkRweXZtVTNES0tPemtuU3lZc2ZRZnJqaGhJZ0Z5V2ZacVJhSzBNSzhnNExVd2hYblBzaWVsWmprY2tfeldxRnR4ZEtBVXJ4N1BfV3JrdGFpSjRieFFqbU",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQakpnS0ZhWXBwVFBrempMVkRweXZtVTNES0tPemtuU3lZc2ZRZnJqaGhJZ0Z5V2ZacVJhSzBNSzhnNExVd2hYblBzaWVsWmprY2tfeldxRnR4ZEtBVXJ4N1BfV3JrdGFpSjRieFFqbUNIS3VxSC1UWVdkSnUzZWswVEpxX3g3enNnTzJCOXdBQnVDamhIOVdWaC1uV0xpeFpncGpvb1VJemxiNTctX2hQV0JVYUw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "first_solar-2026-12-10-022",
+    "date": "2026-12-10",
+    "companies": [
+      "first_solar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Pioneer Yachts Introduces Its First Solar-Electric PY60 - Yahoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmR0dXlPdjlLdnFjSG9KSUR0RkU2TUl3c29VWDdUV0xhM2d1OE1XZzdJM0FJRDNqSjNfU0FkR21HOUtDYk1HNGVzNXRtdDFOcEZjWkw4YUR3R3hmeFFKWUFBRG1oRUJ5dDBjQ29FcD",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmR0dXlPdjlLdnFjSG9KSUR0RkU2TUl3c29VWDdUV0xhM2d1OE1XZzdJM0FJRDNqSjNfU0FkR21HOUtDYk1HNGVzNXRtdDFOcEZjWkw4YUR3R3hmeFFKWUFBRG1oRUJ5dDBjQ29FcDI1ZXRKMmZYZEJqbFFPN01XbmR4ZXhyd25hMzJHbVhMS1MtR3d4YXl6ZXlQM0Y1UTJhVUdFanZHRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "first_solar-2026-12-10-023",
+    "date": "2026-12-10",
+    "companies": [
+      "first_solar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "First Solar (FSLR) Gains Attention On US Manufacturing, Is It Below Fair Value? - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxON2k2UUxBek8yRFB1cS1nc2JzMDdlSFFJMEtTTlQ2akJ1YmVMS3R5QV9KUjhmRkd6cHhYNFNTeUR1SkYzTnYxRzhJRGVnUmpkQ0t5MDNOVTQwamxraGxjdTFaRWwycXphY2hGZ19xVk",
+    "sources": [
+      {
+        "name": "first_solar",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON2k2UUxBek8yRFB1cS1nc2JzMDdlSFFJMEtTTlQ2akJ1YmVMS3R5QV9KUjhmRkd6cHhYNFNTeUR1SkYzTnYxRzhJRGVnUmpkQ0t5MDNOVTQwamxraGxjdTFaRWwycXphY2hGZ19xVkVsUU9SUXN0ekpUT1JMM2ozdmlsN2lPS09ZZ2IxUHg2UGZWaTVxd0RuYnNlN1ltN0pocHYyeGVITEppSlJ1dEJrQlpKUEhTLXk3ZlNqaDhUVnRiWTBxZHFMbmtsd2J4YnNnVHfSAdcBQVVfeXFMT2JTUXpTM1hZT1hvSG12LVkyV2lEVDFEc2F6ZEZEYW1vNkZrU2hhejRycE9sckVwMzBfb2M0ME1pY3hKM1FnbDNnV2t2U0U2MGsyR00zTmhOeFVRdm1VTFZjUUkwWVVtaDFmeUlzd0w2bjRRSjlEZWNScnd1eHlqbnppUUdDUUlCaGNMYXQ4ZTZsVXRvR1NKQWxwZTNwcnVYcnV1Vkh0TkFYY2Zhb1BUUG9mM2hvbkZVYV9PQ05Fd1ljaVVwcmYwdWFNS2tIbVVsZXpBWUQwTXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-024",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "construction_activity"
+    ],
+    "impact": "positive",
+    "title": "CRH Elects Antonio Carrillo Rule to its Board of Directors",
+    "summary": "<p>NEW YORK – December 10, 2026 – CRH (NYSE: CRH), the leading provider of building materials, today announced the appointment of Mr. Antonio Carrillo Rule, 60, to the CRH Board of Directors, effectiv",
+    "sources": [
+      {
+        "name": "crh_news",
+        "url": "https://www.crh.com/media/press-releases/2026/crh-elects-antonio-carrillo-rule-to-its-board-of-directors/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-025",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "construction_activity"
+    ],
+    "impact": "neutral",
+    "title": "Banning Chinese EVs won’t save US auto, merely hasten its demise",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2024/04/Capitol_Building_Full_View-public-domain-e1713472940371.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p c",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-026",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?w=1600\" /></div><p class=\"wp-block-paragraph\">Tesla (TSLA) stock closed at $364.",
+    "sources": [
+      {
+        "name": "electrek",
+        "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-027",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "solar_glass_demand"
+    ],
+    "impact": "neutral",
+    "title": "Shutdown of Sanxing New Materials lines highlights difficulties facing China’s solar glass producers - PV Tech",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGMtUUplQjZmd0tVN3QzcmpNQWRjYUUyRHdtcTIyNzBmMEwxTktnejYzMDJ6RDNveG1hSTJETHNLWHU1Z2RpVnpYd2lDN1poVG5MUHEySEw1NDBRbXFVVldyS2dITGkyWHNGQVRZel",
+    "sources": [
+      {
+        "name": "google_glass_industry",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGMtUUplQjZmd0tVN3QzcmpNQWRjYUUyRHdtcTIyNzBmMEwxTktnejYzMDJ6RDNveG1hSTJETHNLWHU1Z2RpVnpYd2lDN1poVG5MUHEySEw1NDBRbXFVVldyS2dITGkyWHNGQVRZelBPQnJLWWNwLXBvUTFtaFdTOTVhaw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-028",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "capacity"
+    ],
+    "impact": "positive",
+    "title": "Biscoff maker to invest more than $300M in North Carolina plant expansion",
+    "summary": "<p>Lotus Bakeries said the project will add production capacity for cookies and spreads as the brand prepares for further U.S. growth.</p>",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/biscoff-maker-to-build-north-carolina-plant-expansion/876943/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-029",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "construction_activity"
+    ],
+    "impact": "neutral",
+    "title": "Passion, innovation led Clayco Sports execs to launch stadium build team",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/PGfq_6e3HLa4TqteZoER4-CKsCNQbHTTWTrHD3aFXRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMzE0OTE2LmpwZw==",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/passion-innovation-clayco-sports-launch-stadium-build-team/876931/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "tata_chemicals-2026-12-09-001",
     "date": "2026-12-09",
     "companies": [
@@ -426,6 +1013,89 @@
       {
         "name": "construction_dive",
         "url": "https://www.constructiondive.com/news/federal-reserve-rate-hike-pressure-construction-bids/876854/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-09-023",
+    "date": "2026-12-09",
+    "companies": [
+      "corning",
+      "owens_corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Investor Pushes Owens Corning to Sell or Split Up - Roofing Contractor",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFhjRkUtU05PSFpuT1dwNFA5eDhDVEVHNUZZMEE3Mk1LQ2FnOTN5WmFfNU9KeHlXek5LYXBORGZtWFh0RmFjbXptRlBnaFJfVF95TGJxa3NxR3FWa3hNUkh2T2hCVFJLV1loU3VPa0",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFhjRkUtU05PSFpuT1dwNFA5eDhDVEVHNUZZMEE3Mk1LQ2FnOTN5WmFfNU9KeHlXek5LYXBORGZtWFh0RmFjbXptRlBnaFJfVF95TGJxa3NxR3FWa3hNUkh2T2hCVFJLV1loU3VPa09iWlBnbDRuWml0NG84V3laZzlobUtPYUNpRExONHU4N3NHdnNjakYxYm9haWNIMUZO?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "corning-2026-12-09-024",
+    "date": "2026-12-09",
+    "companies": [
+      "corning",
+      "owens_corning"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Owens Corning (1OWC.MI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZkM5b2JJUVlaeXM2WVk1U0FRRTNkSDJEZEJlT0tVUDgyc2s4d1NZRWsxbjZ6U1B3T21xNUpSeVhfWk1FVWR4VU5hNjRSaGoyV1V2YlpR?oc=5\" target=\"_blank\">Owens Corni",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZkM5b2JJUVlaeXM2WVk1U0FRRTNkSDJEZEJlT0tVUDgyc2s4d1NZRWsxbjZ6U1B3T21xNUpSeVhfWk1FVWR4VU5hNjRSaGoyV1V2YlpR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "agc-2026-12-09-025",
+    "date": "2026-12-09",
+    "companies": [
+      "agc"
+    ],
+    "topics": [
+      "earnings",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "AGC INC UNSP/ADR (ASGLY) Stock Price and Data - Business Insider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBuNmpXQ3V6MlJ1MkF5bldiTjhJM0hmUlRGQUtLQ1NOZmRzQlZvc3lYMHdCcjhKVXNWMkJIQUxFVUl2dVJYX0JGR1diYU55Vkk3M3Y0OHBOUGVuWGtjZmJ3MjFBNmMya3FNOWc?oc=5\" ",
+    "sources": [
+      {
+        "name": "agc",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuNmpXQ3V6MlJ1MkF5bldiTjhJM0hmUlRGQUtLQ1NOZmRzQlZvc3lYMHdCcjhKVXNWMkJIQUxFVUl2dVJYX0JGR1diYU55Vkk3M3Y0OHBOUGVuWGtjZmJ3MjFBNmMya3FNOWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-09-026",
+    "date": "2026-12-09",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Saint-Gobain Target Started at EUR77.00 by Barclays - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOb05naW1YbGF3R25qUGRtYmpEYnR5UzBmZUItMFpOTi1qQjJzSWlPX253ZzQ2aTA2SXd2UFpndF9MajVtYmJ6YWhnOVMwU2FGOS1kU2pPb0VicXJNX0NuVjRnbDRhRWMxZTNvNWtsR2",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb05naW1YbGF3R25qUGRtYmpEYnR5UzBmZUItMFpOTi1qQjJzSWlPX253ZzQ2aTA2SXd2UFpndF9MajVtYmJ6YWhnOVMwU2FGOS1kU2pPb0VicXJNX0NuVjRnbDRhRWMxZTNvNWtsR2hqdzFDdXdlWVB1VVA0c1lCOVlXWjB2RGlLVWNVUHE4M2ZhSG5kZGVPbW9RVQ?oc=5",
         "type": "rss"
       }
     ]
@@ -1104,6 +1774,46 @@
     ]
   },
   {
+    "id": "agc-2026-12-08-035",
+    "date": "2026-12-08",
+    "companies": [
+      "agc"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "AGC Completes World’s First UL 2809 Third-Party Validation for PFA Fluoropolymer - 01net",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNZF9ESFlHT3BpWHNCYUFDd2dOb3V3Ti03QXJWUTYtYk8xOHJYcGRkWVE4alVpMEdRZFVMSUNBLVpfSkZJbXRBaGNaQVoyOXI1OFRJT0dIMm9ieVM5OEMteTZKUVQ5Nm52Q1BWYzFLbF",
+    "sources": [
+      {
+        "name": "agc",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZF9ESFlHT3BpWHNCYUFDd2dOb3V3Ti03QXJWUTYtYk8xOHJYcGRkWVE4alVpMEdRZFVMSUNBLVpfSkZJbXRBaGNaQVoyOXI1OFRJT0dIMm9ieVM5OEMteTZKUVQ5Nm52Q1BWYzFLbFZJWUc1c0lKQVBLSTdRNk5uVGFtYWlzRUlGOW9kYk5Idndpalhoc3ppWDRWY0NJQ1puUC1r?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "xinyi_solar-2026-12-08-036",
+    "date": "2026-12-08",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Solar Holdings Limited (0968/HKD) Stock Price Prediction for 2027, 2030-2040 - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZajNobDV4UkNqbF91dHpwLXB6QTFNd1pUX2tGckJGT1RaM1k5b1hoSWNKaWJSZUhTZ3FSLWlqU0pfaHZ2MWJlWVRWV3RucXhHRE5OTFhIWVQxUXBSS2xaV0FweW4?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZajNobDV4UkNqbF91dHpwLXB6QTFNd1pUX2tGckJGT1RaM1k5b1hoSWNKaWJSZUhTZ3FSLWlqU0pfaHZ2MWJlWVRWV3RucXhHRE5OTFhIWVQxUXBSS2xaV0FweW4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-07-001",
     "date": "2026-12-07",
     "companies": [],
@@ -1525,6 +2235,26 @@
       {
         "name": "owens_corning",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LUUx4bUZjdUlrRVBmQWtQQTljeVFvQWQ2U1NrWjVwLWxNejFLQXBsLWxoNmROT21QeDY5aVktQ28tR1JUdHNldUl5UzhkLW5PS3pJTWVud0tpWTZnelpjdGpzZjM0SGdMc1ZVRWNaZ3E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "xinyi_solar-2026-12-07-023",
+    "date": "2026-12-07",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Solar Holdings Stock Climbs 1.9% in Hong Kong - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2dwNGE5MENkekllZDRWMlF3R09aa0RZU2VKR3B1ajJVd3k0WU1Ia2JnanNWbjZDZTZRbW95ZElNdThCbTJrWjJkNTJQc0ZCdXJrQkFZSDBFYVUtVWtrbVd4aEp1cjAyM2xORjE1Wk",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2dwNGE5MENkekllZDRWMlF3R09aa0RZU2VKR3B1ajJVd3k0WU1Ia2JnanNWbjZDZTZRbW95ZElNdThCbTJrWjJkNTJQc0ZCdXJrQkFZSDBFYVUtVWtrbVd4aEp1cjAyM2xORjE1WkY1eVVMUnlIZjdNd0lSS1ZLdmxCUnljLWpjWVJ6ZGQyTkhrUWV2YXlobzN3?oc=5",
         "type": "rss"
       }
     ]

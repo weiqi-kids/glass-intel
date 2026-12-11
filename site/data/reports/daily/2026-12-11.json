@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:19:06.727526Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-11-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "10 Clean Tech Companies to Know - Built In",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HRzhoVF9tVy16ampNcWFVeldsY1I2c055Q1d0OW40bGtkdF9ia0JwZnQ1ak5tME8zZTRobHpqdVUwbS1ueFowRF9KWEx0VlczRXpSRUplTmtGQ3MwbHkzQXUxUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 435,
+    "dup_title": 176,
+    "too_old": 172,
+    "gate1_blocked": 32,
+    "gate2_blocked": 18,
+    "passed": 37,
+    "pass_rate": "14.3%",
+    "gate2_block_rate": "6.9%",
+    "gate2_samples": [
+      "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People ",
+      "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - CXOToday.com",
+      "Owens Corning Is Maintained at Overweight by Barclays - Moomoo",
+      "Owens Corning pressed by activist to focus on roofing, explore sale - Homepros",
+      "Owens Corning (O5Q.F) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為財報相關動態：「10 Clean Tech Companies to Know - Built In」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "10 Clean Tech Companies to Know - Built In（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
