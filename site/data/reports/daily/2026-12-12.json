@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:19:32.518763Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 418,
+    "dup_title": 189,
+    "too_old": 150,
+    "gate1_blocked": 29,
+    "gate2_blocked": 23,
+    "passed": 27,
+    "pass_rate": "11.8%",
+    "gate2_block_rate": "10.0%",
+    "gate2_samples": [
+      "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People ",
+      "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - CXOToday.com",
+      "Ancora aims to end ‘decade of discount’ at Owens Corning - Financial Regulation News",
+      "Owens Corning pressed by activist to focus on roofing, explore sale - Homepros",
+      "Owens Corning Is Maintained at Overweight by Barclays - Moomoo"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-12 無玻璃產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
