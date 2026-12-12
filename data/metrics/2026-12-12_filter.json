@@ -1,11 +1,11 @@
 {
-  "total_raw": 418,
-  "dup_title": 189,
+  "total_raw": 461,
+  "dup_title": 201,
   "no_date": 0,
-  "too_old": 150,
-  "gate1_fail": 29,
-  "gate2_fail": 23,
-  "passed": 27,
+  "too_old": 156,
+  "gate1_fail": 51,
+  "gate2_fail": 25,
+  "passed": 28,
   "gate2_samples": [
     "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People ",
     "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - CXOToday.com",

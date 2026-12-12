@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T01:19:32.612516Z",
+  "generated_at": "2026-12-12T23:55:41.102163Z",
   "highlights": [
     {
       "rank": 1,
@@ -48,10 +48,10 @@
       "sentiment_this_week": 0.5
     },
     "capacity": {
-      "this_week": 1,
+      "this_week": 2,
       "last_week": 4,
-      "week_over_week_change": "-75%",
-      "sentiment_this_week": 0.5
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.75
     }
   },
   "company_7d_summary": {
@@ -104,9 +104,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 154,
+        "this": 155,
         "last": 146,
-        "change_pct": 5.5
+        "change_pct": 6.2
       }
     }
   },
@@ -143,12 +143,12 @@
     },
     {
       "date": "2026-12-12",
-      "event_count": 0,
-      "sentiment_avg": 0.0
+      "event_count": 1,
+      "sentiment_avg": 1.0
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 154 則事件，重點為「Owens Corning (1OWC.MI) interactive stock chart...」。財報、庫存、建築活動為本週焦點話題。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 155 則事件，重點為「Owens Corning (1OWC.MI) interactive stock chart...」。財報、庫存、建築活動為本週焦點話題。",
     "watchlist": [
       {
         "company": "聖戈班",

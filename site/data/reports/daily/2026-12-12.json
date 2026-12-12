@@ -1,29 +1,69 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:19:32.518763Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:55:40.978837Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-12-001",
+      "importance_score": 0.8,
+      "importance_reasons": [
+        "情緒極端",
+        "涉及產能"
+      ],
+      "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "capacity"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 1,
     "sentiment_distribution": {
-      "positive": 0,
+      "positive": 1,
       "neutral": 0,
       "negative": 0
     },
     "top_companies": [],
-    "top_topics": []
+    "top_topics": [
+      {
+        "id": "capacity",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 418,
-    "dup_title": 189,
-    "too_old": 150,
-    "gate1_blocked": 29,
-    "gate2_blocked": 23,
-    "passed": 27,
-    "pass_rate": "11.8%",
-    "gate2_block_rate": "10.0%",
+    "total_raw": 461,
+    "dup_title": 201,
+    "too_old": 156,
+    "gate1_blocked": 51,
+    "gate2_blocked": 25,
+    "passed": 28,
+    "pass_rate": "10.8%",
+    "gate2_block_rate": "9.6%",
     "gate2_samples": [
       "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People ",
       "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - CXOToday.com",
@@ -34,11 +74,11 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無玻璃產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 1 則事件，焦點為產能相關動態：「Zeekr celebrates 1 MILLION deliveries as it plans South A...」。整體情緒偏正面，市場信心回溫。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion（產能）",
+        "level": "yellow"
       },
       {
         "text": "建議持續監控後續發展動態。",
