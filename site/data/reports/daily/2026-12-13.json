@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:37:54.763130Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "agc-2026-12-13-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "AGC to Exhibit at CES 2027 - Eagle-Tribune",
+      "companies": [
+        "agc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWF2U2Yxd24zeVlldjFJd3hXTmhRU3BUM1Y1Q1dMWGQtdXhON2o0NXFjRFhlUjlRSUcxWXJqVHA0UzhZNWdBRnZYYS02SVZSLWhGYWxkbmVFbnlaNktYSWZRMmJzM3ZKNmZZZHhSQ21OTkFpRHNGZ3FrNjNxcmd6a2d5ZHkxYjl0QzN6OWFsdkl2UW15Y1pKS1pPMDI0YUVaWURyZ3RHVTFBeXg5UUsteWpB?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "agc-2026-12-13-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "AGC to Exhibit at CES 2027 - Bluefield Daily Telegraph",
+      "companies": [
+        "agc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFBrMWdodzBwcXN2UExyOTBYa2I3TDFhdXQtaUliZXJzM090bjBjMjBSMzZHeTBpVFozRjl3TjRvYlh5TWJFTUdPSGdIbmwwNS1fYTZkT1pFTkxCaFZWc0Foa19WRVl0cVVNQ2k1cHdOamN4bjlfdWo3STZQaDZvYUZWbUVoNkFSN1NhQ3J3MTBqQlNGVkZFTXoyOG84aDhPeHplQ1VQT1VlSGJxMFE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "oi_glass-2026-12-13-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "What O-I Glass Doubters Saw Before A 74% Fall - Yahoo Finance",
+      "companies": [
+        "oi_glass"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQajByaHBYZEh5SXM4Qk5DaDduTnctakc2THJPNXNFZFlwQ2JjdG5XekZCbGV5R1lPeklnX2V2WGVZOFNmYzJSbTZ6TXE0Tk1nbllaZ2EweHRrMUFSWi11WlFKVHYzNEhocnd3MW5odk5mZmcxNXA0d1cyMy1UZDYtNURXMjRCeDZRWDgtbGdqZFNGZw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "agc",
+        "count": 2
+      },
+      {
+        "id": "oi_glass",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 438,
+    "dup_title": 207,
+    "too_old": 168,
+    "gate1_blocked": 29,
+    "gate2_blocked": 24,
+    "passed": 10,
+    "pass_rate": "4.3%",
+    "gate2_block_rate": "10.4%",
+    "gate2_samples": [
+      "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People ",
+      "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - HRTech Series",
+      "Ancora aims to end ‘decade of discount’ at Owens Corning - Financial Regulation News",
+      "Owens Corning pressed by activist to focus on roofing, explore sale - Homepros",
+      "Owens Corning Is Maintained at Overweight by Barclays - Moomoo"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為旭硝子、O-I Glass相關動態：「AGC to Exhibit at CES 2027 - Eagle-Tribune」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "AGC to Exhibit at CES 2027 - Eagle-Tribune（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "AGC to Exhibit at CES 2027 - Bluefield Daily Telegraph（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

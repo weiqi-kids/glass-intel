@@ -1,0 +1,16 @@
+{
+  "total_raw": 438,
+  "dup_title": 207,
+  "no_date": 0,
+  "too_old": 168,
+  "gate1_fail": 29,
+  "gate2_fail": 24,
+  "passed": 10,
+  "gate2_samples": [
+    "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People ",
+    "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - HRTech Series",
+    "Ancora aims to end ‘decade of discount’ at Owens Corning - Financial Regulation News",
+    "Owens Corning pressed by activist to focus on roofing, explore sale - Homepros",
+    "Owens Corning Is Maintained at Overweight by Barclays - Moomoo"
+  ]
+}
