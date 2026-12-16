@@ -1,20 +1,20 @@
 {
   "tata_chemicals": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6724,
+    "latest": "2026-12-16",
+    "count": 6725,
     "history_complete": true
   },
   "solvay": {
     "earliest": "2001-06-18",
-    "latest": "2026-12-15",
-    "count": 6548,
+    "latest": "2026-12-16",
+    "count": 6549,
     "history_complete": true
   },
   "owens_corning": {
     "earliest": "2006-11-01",
-    "latest": "2026-12-15",
-    "count": 5061,
+    "latest": "2026-12-16",
+    "count": 5062,
     "history_complete": true
   },
   "taiwan_glass": {
@@ -55,20 +55,20 @@
   },
   "saint_gobain": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6926,
+    "latest": "2026-12-16",
+    "count": 6927,
     "history_complete": true
   },
   "corning": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "oi_glass": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-15",
-    "count": 6779,
+    "latest": "2026-12-16",
+    "count": 6780,
     "history_complete": true
   },
   "flat_glass": {
@@ -85,8 +85,8 @@
   },
   "first_solar": {
     "earliest": "2006-11-17",
-    "latest": "2026-12-15",
-    "count": 5049,
+    "latest": "2026-12-16",
+    "count": 5050,
     "history_complete": true
   },
   "au_optronics": {
@@ -103,14 +103,14 @@
   },
   "etf_mxi": {
     "earliest": "2006-09-22",
-    "latest": "2026-12-15",
-    "count": 5089,
+    "latest": "2026-12-16",
+    "count": 5090,
     "history_complete": true
   },
   "etf_tan": {
     "earliest": "2008-04-15",
-    "latest": "2026-12-15",
-    "count": 4698,
+    "latest": "2026-12-16",
+    "count": 4699,
     "history_complete": true
   }
 }

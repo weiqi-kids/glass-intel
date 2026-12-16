@@ -1,29 +1,230 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:35:37.788580Z",
-  "top_events": [],
+  "generated_at": "2026-12-16T18:46:37.021991Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tata_chemicals-2026-12-16-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Compare with Tata Chemicals - Equitymaster",
+      "companies": [
+        "tata_chemicals"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3hSYlJFRUV4ZDRPNFpkcmNPN1VGaEdHS3BYWEpIb1dtZFhTMG1lYllncE9SdDJjdnZUMWtHdW14TkVJb1VqdnR0aFlYLThReEJySkJLaDV5Z1VYX3pCYXdBcmlrR0lpdFZlQ2FfazZGZHBPMk03VEFmUEJJajg5SHR6Z1p2TnV5ZUVtb0RNTGp1bWg1SEZ4SHNLS0stVlpaSXFxWm1LbHRTZnc0?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "fuyao-2026-12-16-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "G Sachs Adjusts TPs for Auto-Related Stocks, Upgrades FUYAO GLASS and MINTH GROUP to Buy, Downgrades LEAPMOTOR and XPENG-W to Neutral - TradingView",
+      "companies": [
+        "fuyao"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPRE9vWVlJNTZpWG8yUXJtVTNhN0VmdEUyZ1ZVX2h6WTV0V2xHRWl0S0N6aXVtZlB2WHhySk1TNzR2cUlmUUItUE1DWlpabDRlMEg2S1l4cEhMeHNlTmVmdDcwU2trU1hSZUZnTmI0MEJBNWJLRFdHaGFRQ3RuVzlYXzh4ME9CSlZrOU5wYkZPb0RYZHBGS3RWODUtM2E0TTF4X0ZyMlUzdmxPSmFSdmpxU0UyYmtXTHBndDMxczFpNmpkdUhNYWJ2cHVNNk0xQmVNSWc2eXA4aTVuVktNS0h6dEtHUDZmSlEyRkN2MV9xV3FpalhNakdqUkJyZ2JROTlXeEdKVDBiT1l1Q1p2RENxMUNzckRRZjg?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "saint_gobain-2026-12-16-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Sweetwater paper mill to supply Saint-Gobain gypsum plants - Papnews",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51aXNIUGl5cUlEU1JzZ2NnMGZMemhhY0dlcmQzbVJiQkNmcmlEckF4czlZTU1Hb2VQbXIxQ2kwc0Z0cF9qbHAtamsxN3NYYXNVaV9SWC1wUFB4UElzdkYyWkJoRGhiY2NpN204?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "saint_gobain-2026-12-16-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Saint-Gobain shares fall to their lowest level in 30 sessions, below €71.22 - Idéal Investisseur",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbkZXQVJUb05jb2RrOUdjam5JalNjOVlJNlUxZFNFbUY2U001UFhlQ1Z2NWdHc1YwckRKR0F1ZnN1TThLeDVVenNZQVBzVzQ3WjBsRVBEVlJYb2ZIQk5uSDJnOERVN0xidzFvQVpLYUlvelZodW9SWEtqa2pmeFZqVlM1N19pTVNvTDZiU0xHVVFKZklJcVdzX2VLMHI1VDd1dHU5S1c1NzMwbHdBUXRpRDFQWlA5VTZ1cURBejNoa2RlZjVjM0o0Qy04M3NxS3Mx?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "oi_glass-2026-12-16-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "O-I Glass schedules Q3 2026 earnings call for October 28 - scanx.trade",
+      "companies": [
+        "oi_glass"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWJhaFNhODRHMmFSbFVLdGoyRmI3aFNTTU1GbnljLXJiR29ya1V2SUw1WHRPWEwzNGF4LXRjcWZoQ2NjOGFwZUk4clNEaFF2NHI3RE9QVHNlU2NkWDJpdTRLUU9NV2ZPOVpvRGM4dGQ5M3NXS2lIdTM5NDF3TWE3aDV2WE5TQ2JqYXdMLS1zS1hZOWw5dzNvMnR6ZTM3ZmRoUVBYMjJoNU80ek1Ebnc?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "glass_fiber_electronics": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "construction_activity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 14,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0
+      "positive": 1,
+      "neutral": 12,
+      "negative": 1
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "saint_gobain",
+        "count": 3
+      },
+      {
+        "id": "fuyao",
+        "count": 2
+      },
+      {
+        "id": "first_solar",
+        "count": 2
+      },
+      {
+        "id": "tata_chemicals",
+        "count": 1
+      },
+      {
+        "id": "oi_glass",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 10
+      },
+      {
+        "id": "inventory",
+        "count": 4
+      },
+      {
+        "id": "glass_fiber_electronics",
+        "count": 1
+      },
+      {
+        "id": "construction_activity",
+        "count": 1
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 438,
-    "dup_title": 193,
-    "too_old": 168,
-    "gate1_blocked": 31,
-    "gate2_blocked": 26,
-    "passed": 20,
-    "pass_rate": "8.2%",
-    "gate2_block_rate": "10.6%",
+    "total_raw": 854,
+    "dup_title": 379,
+    "too_old": 331,
+    "gate1_blocked": 64,
+    "gate2_blocked": 43,
+    "passed": 37,
+    "pass_rate": "7.8%",
+    "gate2_block_rate": "9.1%",
     "gate2_samples": [
       "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People ",
       "Tata Chemicals Unifies Global HR Operations Through New Digital Platform myWOW - HRTech Series",
@@ -34,15 +235,19 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-16 無玻璃產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 14 則事件，焦點為聖戈班、福耀玻璃、First Solar相關動態：「Compare with Tata Chemicals - Equitymaster」。主要關注主題為財報、庫存、玻纖電子，市場情緒中性。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "Compare with Tata Chemicals - Equitymaster（財報）",
+        "level": "yellow"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "G Sachs Adjusts TPs for Auto-Related Stocks, Upgrades FUYAO GLASS and MINTH G...（財報、庫存）",
+        "level": "yellow"
+      },
+      {
+        "text": "庫存話題出現 4 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
       }
     ]
   },

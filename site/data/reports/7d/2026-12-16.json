@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:35:37.920265Z",
+  "generated_at": "2026-12-16T18:46:37.131940Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,9 +18,9 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "earnings": {
-      "this_week": 5,
+      "this_week": 15,
       "last_week": 61,
-      "week_over_week_change": "-92%",
+      "week_over_week_change": "-75%",
       "sentiment_this_week": 0.0
     },
     "capacity": {
@@ -28,31 +28,69 @@
       "last_week": 3,
       "week_over_week_change": "-67%",
       "sentiment_this_week": 1.0
+    },
+    "inventory": {
+      "this_week": 4,
+      "last_week": 13,
+      "week_over_week_change": "-69%",
+      "sentiment_this_week": 0.0
+    },
+    "glass_fiber_electronics": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "construction_activity": {
+      "this_week": 1,
+      "last_week": 11,
+      "week_over_week_change": "-91%",
+      "sentiment_this_week": 0.0
     }
   },
   "company_7d_summary": {
     "agc": {
-      "event_count": 2,
+      "event_count": 3,
       "sentiment_avg": 0.0,
       "rank": 1
     },
     "oi_glass": {
-      "event_count": 2,
+      "event_count": 3,
       "sentiment_avg": 0.0,
       "rank": 2
     },
     "longi": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "tata_chemicals": {
       "event_count": 1,
       "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "fuyao": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "saint_gobain": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
       "rank": 3
+    },
+    "first_solar": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 6
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 115,
+        "this": 132,
         "last": 166,
-        "change_pct": -30.7
+        "change_pct": -20.5
       }
     }
   },
@@ -84,25 +122,29 @@
     },
     {
       "date": "2026-12-15",
-      "event_count": 18,
-      "sentiment_avg": 0.03
+      "event_count": 21,
+      "sentiment_avg": 0.02
     },
     {
       "date": "2026-12-16",
-      "event_count": 0,
+      "event_count": 14,
       "sentiment_avg": 0.0
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 115 則事件，重點為「Owens Corning (1OWC.MI) insider ownership and h...」。事件量較上週減少，市場進入觀望階段。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 132 則事件，重點為「Owens Corning (1OWC.MI) insider ownership and h...」。財報、庫存、產能為本週焦點話題。",
     "watchlist": [
       {
         "company": "旭硝子",
-        "reason": "本週有 2 則相關事件，建議持續追蹤動態。"
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
       },
       {
         "company": "O-I Glass",
-        "reason": "本週有 2 則相關事件，建議持續追蹤動態。"
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "聖戈班",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
   },
