@@ -1,0 +1,16 @@
+{
+  "total_raw": 396,
+  "dup_title": 180,
+  "no_date": 0,
+  "too_old": 150,
+  "gate1_fail": 33,
+  "gate2_fail": 16,
+  "passed": 17,
+  "gate2_samples": [
+    "Price to book forward of SCR-Sibelco N.V. – LSX:A0D835 - TradingView",
+    "Hunt Midwest lands Owens Corning for massive Northland industrial project - The Business Journals",
+    "Ancora aims to end ‘decade of discount’ at Owens Corning - Financial Regulation News",
+    "Weekly Recap: AGC Hirai to Become Chairman and Director and Fluon PFA Gains UL Verification - Tradin",
+    "AGC to Exhibit at CES 2027 - Rutland Herald"
+  ]
+}
