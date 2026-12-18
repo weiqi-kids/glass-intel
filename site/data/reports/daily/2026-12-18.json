@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:49:15.290955Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "flat_glass-2026-12-18-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Price to earnings forward of Flat Glass Group Co., Ltd. Class A – SSE:601865 - TradingView",
+      "companies": [
+        "flat_glass"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUp6ekpib2pDc1dMRGZzemk5TkNTYVduZ2FzeEVEXzFlSXN5UzJKX3RHMV81THFWNG5tWmtCZXRUbXJTR05PTkdNdXJrWUpZU0pZS0pXdHQwUklISENQa3FFWXpkNU8wcFhCVDdrVXNfb05hRzhGM0NxT3lXQXVST19iVEFqNUZ1Zmx6WlZWWnB6S0o3enhVblNva2E4djB1?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-18-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "FEVE becomes Glass Packaging Europe - Glass International",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTkF6ODFaOWNsMTIwWlMtR3JMczZTRFlkRXAxRGRxLXVGX1ozS3BIOE5WaXhGdFlwOWs1c25TNGRNLVV4SUU1TTV5dDVxMnM1ZGdTTU1uRlBzUTVqYWVIQ3lNQkZVWFF3aktWTGRsTjl3VkxxU3J0S2p2SVZ6Y3VkVGNR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "saint_gobain-2026-12-18-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Linklaters Advises Saint-Gobain on Sale of Nordic and Baltic Building Materials Distribution Business to Mestergruppen - CEE Legal Matters",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "construction_activity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOem03cnhPNTZ4OU9mSkVNMkw1Q0NuVkFCOE5XZmJQWFdHX2xhdTF4MXQ5SGFVdENGb3hNOGtod1pqczdKRUZQUG42aTJGMm41Zmc2cm5SWXhLTjF6eGVHdVFOS1FYQmw1Ylk5QUhDaXdSNEdNYUphU2Q0ZDBKcnpIR0VwVEJ6LWVQZnFFZ0tiUlBOTUtfS1RRSE1YUGtxRXlsZnJWQUNoWE9mTWxWM0pQOHFxcWoxdkNzTWdybVpxRXIybkcwbnZIRzhRWXVGZXhkM1ZueVlvOHVfNnJrVFNuT3lWc2cwMWN5X0tlWmRRNWtHR1daVEZWV0k1V0g?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "first_solar-2026-12-18-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway - Canary Media",
+      "companies": [
+        "first_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qSjdzdW1FSDVYOWxmMmpqTllPZHhGNHVURVNLWEd4N0pDSTBIb1QxVGlLWDUxbmpndlBBMTNNS3llUmJueGFpeE5qd2FlR2tlSFpIcVR5NVVUMFhPRjhjRUh5dF9SWEczejlJenZneE0xalhBZTlGRWVRS0xMdw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-18-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rimac ends Nevera production at 71 electric hypercars, with no successor",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "construction_activity"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://electrek.co/2026/12/18/rimac-nevera-production-ends-71-electric-hypercars-no-successor/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "construction_activity": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "saint_gobain",
+        "count": 1
+      },
+      {
+        "id": "flat_glass",
+        "count": 1
+      },
+      {
+        "id": "first_solar",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "construction_activity",
+        "count": 2
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 414,
+    "dup_title": 185,
+    "too_old": 160,
+    "gate1_blocked": 28,
+    "gate2_blocked": 19,
+    "passed": 22,
+    "pass_rate": "9.6%",
+    "gate2_block_rate": "8.3%",
+    "gate2_samples": [
+      "Price to book forward of SCR-Sibelco N.V. – LSX:A0D835 - TradingView",
+      "Compare Tata Chemicals with - Equitymaster",
+      "Hunt Midwest lands Owens Corning for massive Northland industrial project - The Business Journals",
+      "Ancora aims to end ‘decade of discount’ at Owens Corning - Financial Regulation News",
+      "Weekly Recap: AGC Hirai to Become Chairman and Director and Fluon PFA Gains UL Verification - Tradin"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為聖戈班、福萊特、First Solar相關動態：「Price to earnings forward of Flat Glass Group Co., Ltd. C...」。主要關注主題為建築活動、財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Price to earnings forward of Flat Glass Group Co., Ltd. Class A – SSE:601865 ...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "FEVE becomes Glass Packaging Europe - Glass International（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

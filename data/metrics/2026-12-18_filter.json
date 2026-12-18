@@ -1,0 +1,16 @@
+{
+  "total_raw": 414,
+  "dup_title": 185,
+  "no_date": 0,
+  "too_old": 160,
+  "gate1_fail": 28,
+  "gate2_fail": 19,
+  "passed": 22,
+  "gate2_samples": [
+    "Price to book forward of SCR-Sibelco N.V. – LSX:A0D835 - TradingView",
+    "Compare Tata Chemicals with - Equitymaster",
+    "Hunt Midwest lands Owens Corning for massive Northland industrial project - The Business Journals",
+    "Ancora aims to end ‘decade of discount’ at Owens Corning - Financial Regulation News",
+    "Weekly Recap: AGC Hirai to Become Chairman and Director and Fluon PFA Gains UL Verification - Tradin"
+  ]
+}
