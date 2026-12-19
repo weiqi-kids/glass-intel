@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:57:31.555474Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "owens_corning-2026-12-19-001",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "OWENS CORNING (1OWC.MI) Q2 FY2026 earnings call transcript - Yahoo Finance",
+      "companies": [
+        "owens_corning",
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOU1TZlBwenZCY3F4WkNZdm1kZWJvbndqeVc0RThDaTdrT0UzdnhpVkQ4V180Tkk5c3F2LUlPNElHWFU1UVpPTVp6VE1PYkJIRlJzMFJ0U0lpYV9XNVVlQXUzbWJqYWJUX2FaTUkyUUpTSng0S0g3aXdFU0VvdXAwUDRjZFBkR3k2blNEN2lwbjF6aTdE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "owens_corning",
+        "count": 1
+      },
+      {
+        "id": "corning",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 433,
+    "dup_title": 206,
+    "too_old": 170,
+    "gate1_blocked": 34,
+    "gate2_blocked": 13,
+    "passed": 10,
+    "pass_rate": "4.4%",
+    "gate2_block_rate": "5.7%",
+    "gate2_samples": [
+      "Price to book forward of SCR-Sibelco N.V. – LSX:A0D835 - TradingView",
+      "Compare Tata Chemicals with - Equitymaster",
+      "Hunt Midwest lands Owens Corning for massive Northland industrial project - The Business Journals",
+      "AGC to Exhibit at CES 2027 - Business Wire",
+      "Weekly Recap: AGC Hirai to Become Chairman and Director and Fluon PFA Gains UL Verification - Tradin"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為Owens Corning、康寧相關動態：「OWENS CORNING (1OWC.MI) Q2 FY2026 earnings call transcrip...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "OWENS CORNING (1OWC.MI) Q2 FY2026 earnings call transcript - Yahoo Finance（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Owens Corning、康寧為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

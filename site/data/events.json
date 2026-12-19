@@ -1,5 +1,26 @@
 [
   {
+    "id": "owens_corning-2026-12-19-001",
+    "date": "2026-12-19",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "OWENS CORNING (1OWC.MI) Q2 FY2026 earnings call transcript - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOOU1TZlBwenZCY3F4WkNZdm1kZWJvbndqeVc0RThDaTdrT0UzdnhpVkQ4V180Tkk5c3F2LUlPNElHWFU1UVpPTVp6VE1PYkJIRlJzMFJ0U0lpYV9XNVVlQXUzbWJqYWJUX2FaTUkyUU",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOU1TZlBwenZCY3F4WkNZdm1kZWJvbndqeVc0RThDaTdrT0UzdnhpVkQ4V180Tkk5c3F2LUlPNElHWFU1UVpPTVp6VE1PYkJIRlJzMFJ0U0lpYV9XNVVlQXUzbWJqYWJUX2FaTUkyUUpTSng0S0g3aXdFU0VvdXAwUDRjZFBkR3k2blNEN2lwbjF6aTdE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "saint_gobain-2026-12-18-001",
     "date": "2026-12-18",
     "companies": [
@@ -89,6 +110,139 @@
       {
         "name": "google_glass_industry",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTkF6ODFaOWNsMTIwWlMtR3JMczZTRFlkRXAxRGRxLXVGX1ozS3BIOE5WaXhGdFlwOWs1c25TNGRNLVV4SUU1TTV5dDVxMnM1ZGdTTU1uRlBzUTVqYWVIQ3lNQkZVWFF3aktWTGRsTjl3VkxxU3J0S2p2SVZ6Y3VkVGNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "owens_corning-2026-12-18-006",
+    "date": "2026-12-18",
+    "companies": [
+      "owens_corning",
+      "corning"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Analysts Offer Insights on Industrial Goods Companies: Owens Corning (OC) and ABM Industries (ABM) - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxPbGQ3X05JTUZSZ1YtUkZmOC0xbW9UMkVBTVdiejV3UDhyUmlHSk1tWE1QY0d1R2ZScU1BeEFidnFlR1g3TU45WXlkRVJ3bmRVWUdla0hGT0szaFJYbmRKVVdLcHJoN2owTXZjMVl4Yl",
+    "sources": [
+      {
+        "name": "owens_corning",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbGQ3X05JTUZSZ1YtUkZmOC0xbW9UMkVBTVdiejV3UDhyUmlHSk1tWE1QY0d1R2ZScU1BeEFidnFlR1g3TU45WXlkRVJ3bmRVWUdla0hGT0szaFJYbmRKVVdLcHJoN2owTXZjMVl4YlNCZVJYZVlEN2prczZqRklKZWhPWElfMEFSaG5WVlFmMWlwdDlVZ19IZmRSWVY2eGRYM0xtVWxDYWtwVl9HOU4wY0pyVEgybmZGUTBvUkF4a3J2WjFFQXZZQkc0SkhNZ3hsVjVrNkF6ZGZJRnJJUHBtb3NnUkI0LVFaeXhweVZHekxnWFVwX3ROUXJfcmZjazM3MnphX1VjQVZJQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-18-007",
+    "date": "2026-12-18",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Saint-Gobain to acquire Sweetwater Paper Mill from Greif - Recycling Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNMm1PeU4waXJQdF8tSmxEaTBtZVhjODRoZk5uQjFlaHF0ZDRCbzYzc0VrVHlVbHlNTWszWUhxVXdESnFzZkJpeUd4TVhQQUpYeEZfN2lJVG1mV19KTC00c2R3UDR0SUdIV1F4aXNKY2",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMm1PeU4waXJQdF8tSmxEaTBtZVhjODRoZk5uQjFlaHF0ZDRCbzYzc0VrVHlVbHlNTWszWUhxVXdESnFzZkJpeUd4TVhQQUpYeEZfN2lJVG1mV19KTC00c2R3UDR0SUdIV1F4aXNKY2VOaFRTc1lOWjdlckpjWVFQN25SNEQzQWp1eXVQNlVrTjNqdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "saint_gobain-2026-12-18-008",
+    "date": "2026-12-18",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Saint-Gobain acquires US paper mill, securing 90 manufacturing jobs - The Manufacturer",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQM1RBTUk4YTBrS0VkdWp3Y2h4Y3dNY21pY0hCY3QwQ25Ra2lfLXV1YWdDR1l3M0hMbXNoS2VkcUQxdWdKbTVpdFVWM3ZWRkhLb1plR2VUU3R3c3FrMlNfLUtlV2dQbC1LNnlTOGhJcH",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM1RBTUk4YTBrS0VkdWp3Y2h4Y3dNY21pY0hCY3QwQ25Ra2lfLXV1YWdDR1l3M0hMbXNoS2VkcUQxdWdKbTVpdFVWM3ZWRkhLb1plR2VUU3R3c3FrMlNfLUtlV2dQbC1LNnlTOGhJcHUtWnMxRkFwRGJpN3ZtbWI1aGJnajNzX1lOVldJQXpGN3NnTHl4eHlwNHVjdjBRejdZV3p3ejh2ZEhwUXFS?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "au_optronics-2026-12-18-009",
+    "date": "2026-12-18",
+    "companies": [
+      "au_optronics"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "AU Optronics Files Petition For Certiorari With SCOTUS - Legal 500",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxORmgtRjBPSnNFdTQ2QUNCOVB1Ymw5UzBnQVROUmY1OFRVZ1N5VUlMbG9DQlVUeHlmQTRfR0VkVUhjTFFTM09obUVweWxSXzM5YVRwaFViRkJQdEVJOHhCVUdyZjdUMjdwRG9HeWJLd0",
+    "sources": [
+      {
+        "name": "au_optronics",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmgtRjBPSnNFdTQ2QUNCOVB1Ymw5UzBnQVROUmY1OFRVZ1N5VUlMbG9DQlVUeHlmQTRfR0VkVUhjTFFTM09obUVweWxSXzM5YVRwaFViRkJQdEVJOHhCVUdyZjdUMjdwRG9HeWJLd0J6djAySFotelU4aXNGNkZmZEpSejZXaVVnSVVaTXY2WnF1QTRDN0VnQTZjS0dtbVBiMVJvZU1vT0xpanBtbWh1TFRJU2FlV2lLWjdYd2U4dU5PWERtV2MxMFBJeDI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-010",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "construction_activity"
+    ],
+    "impact": "neutral",
+    "title": "Onyx integrates photovoltaic skylights in historic Spain building - Solarbytes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR3RlUGxJdHlJUmtSOFFUdWRfang1N0NpNzNrYklUOVdWdmVqaEY0YWFKVGFjRW1PZERyRVhRUjRYRGVKeXhBS2FfMWJiNTloNFZTMWVYZVg0RjBKRDNFVE43d1NkWnZQYWRkWUJSUG",
+    "sources": [
+      {
+        "name": "google_solar_glass",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR3RlUGxJdHlJUmtSOFFUdWRfang1N0NpNzNrYklUOVdWdmVqaEY0YWFKVGFjRW1PZERyRVhRUjRYRGVKeXhBS2FfMWJiNTloNFZTMWVYZVg0RjBKRDNFVE43d1NkWnZQYWRkWUJSUGYtRVY0VmNnWTlOT0ZKVVFkTWRHRTB0VVdPVUoyelk5WndVNm1EUnpfSEFiSXo5ajJCMzhjdDhWbVc5NUFjdkFnVTFBT1VSaW9ZMDduZTIyS1Z2SEg2SDl6VzV4WUF6NWM1VlAwcHFWTXNhdURpSVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-011",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "construction_activity"
+    ],
+    "impact": "neutral",
+    "title": "STO Building Group names new CEO",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/ynX3l5KvZTS_o0GlWe-iNlKG_aqFnRVWEMcQfu9Wsl4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Qcm92by1BaXJwb3J0LVRvcHBpbmctT3V0LUxh",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/sto-building-group-new-ceo/886321/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-012",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "construction_activity"
+    ],
+    "impact": "neutral",
+    "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+    "summary": "<p>The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.&nbsp;</p>",
+    "sources": [
+      {
+        "name": "construction_dive",
+        "url": "https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/",
         "type": "rss"
       }
     ]
@@ -859,6 +1013,24 @@
     ]
   },
   {
+    "id": "saint_gobain-2026-12-16-019",
+    "date": "2026-12-16",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Saint-Gobain : Goldman Sachs reaffirms its Neutral rating - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUh4VmozZ3NjVXdFYVJ6MUt2Vm9vTVNzM0ZFeklnTjJqLWN6Zm5YQWd1WjZISXNYM2d5WXRzWS05M1F3YmpENkdEU0lVSzhKYm9helAtaTc2UXZCdWRGdTh3NGVHZjVuVG9BQzhzam",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUh4VmozZ3NjVXdFYVJ6MUt2Vm9vTVNzM0ZFeklnTjJqLWN6Zm5YQWd1WjZISXNYM2d5WXRzWS05M1F3YmpENkdEU0lVSzhKYm9helAtaTc2UXZCdWRGdTh3NGVHZjVuVG9BQzhzam1qUWMwY1B6a0lCNE5zeV9YeVRybk9RNTFUUkRJdEhETlRieFVGOTFSMzFlcWVLSzlBeUg3czVMbW1HNF81?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "oi_glass-2026-12-15-001",
     "date": "2026-12-15",
     "companies": [
@@ -1366,6 +1538,28 @@
       {
         "name": "google_glass_industry",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQUUxMWFKRF82M05uRnpndEtmVGFTeGZqTmpBRVU4RmtPOVIyOUpCUnpSQ2VMNk04Vl9GOEswOVJQbUphaEE2MXJhMzB3b0JEZFBOTVBzelVUZkd3ZFo3Ullld094bzVaVGZCR2syMWpGVE1FTDZyS1FHTXRFcEJ1YnFYMWxvSXJVVkhISXVkY0YyWVllODEwZnUzX011VmViX1l2Y3NQM2lNZThXc1pTd2trVHhrUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "au_optronics-2026-12-15-028",
+    "date": "2026-12-15",
+    "companies": [
+      "au_optronics"
+    ],
+    "topics": [
+      "earnings",
+      "guidance",
+      "inventory"
+    ],
+    "impact": "neutral",
+    "title": "Au Optronics Stock Price Forecast. Should You Buy AUOTY? - StockInvest.us",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qTnRXRmRsWERWZTM1X2pIczhWYmUwaTNvZEt1d0k5a1VYdF9LQ21QWjg4dkU1aGtBZXNZOFdMVnRQTFJMX0ZpVXFB?oc=5\" target=\"_blank\">Au Optronics Stock Price Fo",
+    "sources": [
+      {
+        "name": "au_optronics",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qTnRXRmRsWERWZTM1X2pIczhWYmUwaTNvZEt1d0k5a1VYdF9LQ21QWjg4dkU1aGtBZXNZOFdMVnRQTFJMX0ZpVXFB?oc=5",
         "type": "rss"
       }
     ]
