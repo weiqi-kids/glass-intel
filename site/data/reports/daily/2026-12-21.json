@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:44:17.182938Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-21-010",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "EV sales are SURGING in Canada, up nearly 50% through Q3",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/"
+    },
+    {
+      "rank": 2,
+      "event_id": "xinyi_solar-2026-12-21-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Xinyi Solar Holdings Limited (0968/HKD) Stock Price History & Data - Traders Union",
+      "companies": [
+        "xinyi_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UNU51UWIzMWR2bUY0WnJWSEJXTGl6VjRFaUZseTlTUGNGTkVDQmhSWGxxS25MYWNiQ2Q0aDdyTG1LNmViTGVPYVVPc1VsTlItSDdjR3VremJjc1lDOFNOZ3pwVW0zUVRWMEY4?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "fuyao-2026-12-21-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Bearish block trade of FUYAO GLASS(03606) 103.6K shares at $52.95, $5.486M turnover - AAstocks",
+      "companies": [
+        "fuyao"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZYU8yRVhBdTFKaU53bU5hVDI3X1c1bUsxTXRpMDdlYmlFdGRWQ2J4aVZyOHlYakQ0YTF1dzdlRG1SLUhZaGJIazU2RC10Q0dPbkN4S0wwSG93S2w1Y3lFRXFZVENMX0F2MlBEQmd3elUxUTg?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "saint_gobain-2026-12-21-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Saint-Gobain sells Dahl Finland and Baltics unit to Sonepar - Investing.com",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRk1MeWFiUmloU1hfNUxwWmdGVDNzamdPQkVqbnJiTk0wR19XSDZSNTJUYXl0R0VERW9vcmhETjVSOV92MmNGenRTdGxKZmpBaDFuUTFHQXUwNDNtaWNXYUF3czZVQ3hKQ0JHN084VTViUE9nLWJoSXp5VkZaaUljLWN3NlFvd2paV2JTVEVqdnN2QVVzZlp5VkJfMVpqXzR2Y3Eza1N6QTNXVnlwVTFlVXUyREZ6dw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "saint_gobain-2026-12-21-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Saint-Gobain signs agreement with Sonepar to sell Dahl in Finland, Estonia and Lithuania - Idéal Investisseur",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZUdYSjIxY3F6aGdjQW5XNW1wTnBWbUxGVjNLaVdyRV85VXFtSDk2bklJVUJtd0pzRzJ2RHRpdjVvck5XN2w1ZmgzTnR6VDBhcFoxdU1Ha0JYVFVuZXpHMlplMjFjV1p3RDRndHVhLXN3d3d1QmZqRW42bVdwcE55TVd6eTZvcG9LN1Q2eUpDNnhxRmVTWUNBcXNCSUhoV1ROa3NzWWxLM1lLUEtQbVNZT19TRFRPZUpCMzJ3TU9qOEdTS3dURHl5T3hZa0JaNFFqWkJIN2xuSWpnOVNsU3Bz?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "auto_glass_trends": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "construction_activity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "capacity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 15,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 13,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "saint_gobain",
+        "count": 2
+      },
+      {
+        "id": "oi_glass",
+        "count": 2
+      },
+      {
+        "id": "xinyi_solar",
+        "count": 1
+      },
+      {
+        "id": "fuyao",
+        "count": 1
+      },
+      {
+        "id": "longi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 12
+      },
+      {
+        "id": "inventory",
+        "count": 3
+      },
+      {
+        "id": "auto_glass_trends",
+        "count": 1
+      },
+      {
+        "id": "construction_activity",
+        "count": 1
+      },
+      {
+        "id": "capacity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 434,
+    "dup_title": 200,
+    "too_old": 166,
+    "gate1_blocked": 31,
+    "gate2_blocked": 15,
+    "passed": 22,
+    "pass_rate": "9.4%",
+    "gate2_block_rate": "6.4%",
+    "gate2_samples": [
+      "Hunt Midwest lands Owens Corning for massive Northland industrial project - The Business Journals",
+      "Weekly Recap: AGC Hirai to Become Chairman and Director and Fluon PFA Gains UL Verification - Tradin",
+      "OSHA, Fuyao reach $399K settlement over worker’s amputation injury - Dayton Daily News",
+      "Saint-Gobain To Sell Dahl In Finland, Baltics To Sonepar - TradingView",
+      "Saint-Gobain signs an agreement to sell its Dahl distribution business in Finland and the Baltic Sta"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 15 則事件，焦點為聖戈班、O-I Glass、信義光能相關動態：「EV sales are SURGING in Canada, up nearly 50% through Q3」。主要關注主題為財報、庫存、汽車玻璃趨勢，市場情緒中性。",
+    "signals": [
+      {
+        "text": "EV sales are SURGING in Canada, up nearly 50% through Q3（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Xinyi Solar Holdings Limited (0968/HKD) Stock Price History & Data - Traders ...（財報、庫存）",
+        "level": "yellow"
+      },
+      {
+        "text": "庫存話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

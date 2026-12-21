@@ -1,0 +1,16 @@
+{
+  "total_raw": 434,
+  "dup_title": 200,
+  "no_date": 0,
+  "too_old": 166,
+  "gate1_fail": 31,
+  "gate2_fail": 15,
+  "passed": 22,
+  "gate2_samples": [
+    "Hunt Midwest lands Owens Corning for massive Northland industrial project - The Business Journals",
+    "Weekly Recap: AGC Hirai to Become Chairman and Director and Fluon PFA Gains UL Verification - Tradin",
+    "OSHA, Fuyao reach $399K settlement over worker’s amputation injury - Dayton Daily News",
+    "Saint-Gobain To Sell Dahl In Finland, Baltics To Sonepar - TradingView",
+    "Saint-Gobain signs an agreement to sell its Dahl distribution business in Finland and the Baltic Sta"
+  ]
+}
