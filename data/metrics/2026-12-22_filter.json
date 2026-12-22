@@ -1,0 +1,16 @@
+{
+  "total_raw": 434,
+  "dup_title": 201,
+  "no_date": 0,
+  "too_old": 166,
+  "gate1_fail": 29,
+  "gate2_fail": 11,
+  "passed": 27,
+  "gate2_samples": [
+    "Owens Corning Inc Market Cap – NYSE:OC - TradingView",
+    "Xinyi Solar Holdings Ltd. Market Cap – HKEX:968 - TradingView",
+    "Saint-Gobain To Sell Dahl In Finland, Baltics To Sonepar - TradingView",
+    "Saint-Gobain signs an agreement to sell its Dahl distribution business in Finland and the Baltic Sta",
+    "Compagnie de Saint-Gobain S.A. (GOB.F) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:41:50.903500Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-22-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Magadi's silent Christmas - Daily Nation",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUms5VDNFd3lud3QzUFROY19aOXVVYTIzOVA4MTNndy1PRTZsckphUGppOUdtUmh0MHNhX2Vqc2tpSU41QVB0Q1REMzIzQUd1MXdkMUx4aEJwOG44U01JbkRYenF1TWo5bXBzQVFLeVlPVTlxVEdLTWxMcVF4YlprdXJtSlFoUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tata_chemicals-2026-12-22-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tata Chemicals hosts first Digital Day to accelerate digital transformation and innovation - Manufacturing Today India",
+      "companies": [
+        "tata_chemicals"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9heTVpcS16c0VsVThndlZVNE92QWlMWjczS0hibTlHdFhTZ1BjSzE4cVZRNzE0aE5DZGh5MDljN0RGVkVCN1JHd25Xd2dqRXp2TnNaQ1hiUkNCMFZQLVhvWGVodWU1T0xBTGwtWGZhLXJhSmNJMHVDT2ZRSk4?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "tata_chemicals-2026-12-22-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tata Chemicals Organises First Digital Day to Drive Innovation and Transformation - Chemical Industry Digest",
+      "companies": [
+        "tata_chemicals"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY21vMnBtVU5BMHFSSTAwZDNnd3lLemZHWV9kTVBRdGo4OG1NS1JpeEVvUUtjYm5OaFZNY3Q1a3pXYnBJa0N2RlA1U3c1NWkxa3h6LXI4NGp0MG11eWZvR0dIeEFqaUYwX1NDN2NIRTBhZWVUaHcxTXNGMElMMGJVQ0JzZXM0M3ZXYlRzME9ucnpaVUlLRWpsNWNNV3I3dkVJRnBJRlFXMndkM2M?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "tata_chemicals-2026-12-22-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tata Chemicals Hosts First Digital Day to Accelerate Digital Transformation and Innovation - IT Voice Media",
+      "companies": [
+        "tata_chemicals"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQjNPNVFqamg3d2V5T2lSZ21UZkJOR2xEbjRGYkNVbHY5MHYwVTVjVS10WGJxZFgtV1JjTUM3TWtCOHlhQk55UFRjcGpHemxra1NVOGZpNlVLck1UOE5paU05T0NVZmxVZlQ3LUFRSGtXZjNETU83RE0ySFNWWTg1ZTZsTWZ3QkhuOTQ5UU9OSHFPcFBJNmN1U1cwcXpRRTNGbXhsa2x1cVQxSHRSSHUxRXh5UQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-22-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "5 Ruto’s directives and decisions that shocked Kenyans in 2026 - People Daily",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXZJSzZWNGpseTY3cW05V29TdEc3RWNkOGwtTmhTWFhvSnVJWC1hRFlISGFEcEVGRWZDenRyeHhXaWE0U0dHdW50bUxhQ21jX3pTMmdFVXRNX3o5ZHF5SS1vZ0FuT29fOFFtdjZJWmZOMllGRVg2ZHNSaUtEby10MmFPZTJSSnlBRkxPbk83R0pzWDhBX204SHpNYnYtLXpmSVhrS1F6OTE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 9,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.17,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "construction_activity": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 15,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 14,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "tata_chemicals",
+        "count": 4
+      },
+      {
+        "id": "oi_glass",
+        "count": 2
+      },
+      {
+        "id": "first_solar",
+        "count": 2
+      },
+      {
+        "id": "xinyi_glass",
+        "count": 1
+      },
+      {
+        "id": "fuyao",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 9
+      },
+      {
+        "id": "inventory",
+        "count": 3
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      },
+      {
+        "id": "construction_activity",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 434,
+    "dup_title": 201,
+    "too_old": 166,
+    "gate1_blocked": 29,
+    "gate2_blocked": 11,
+    "passed": 27,
+    "pass_rate": "11.6%",
+    "gate2_block_rate": "4.7%",
+    "gate2_samples": [
+      "Owens Corning Inc Market Cap – NYSE:OC - TradingView",
+      "Xinyi Solar Holdings Ltd. Market Cap – HKEX:968 - TradingView",
+      "Saint-Gobain To Sell Dahl In Finland, Baltics To Sonepar - TradingView",
+      "Saint-Gobain signs an agreement to sell its Dahl distribution business in Finland and the Baltic Sta",
+      "Compagnie de Saint-Gobain S.A. (GOB.F) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 15 則事件，焦點為塔塔化工、O-I Glass、First Solar相關動態：「Magadi's silent Christmas - Daily Nation」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Magadi's silent Christmas - Daily Nation（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Tata Chemicals hosts first Digital Day to accelerate digital transformation a...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "庫存話題出現 3 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
