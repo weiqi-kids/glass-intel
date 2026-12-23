@@ -1,0 +1,16 @@
+{
+  "total_raw": 434,
+  "dup_title": 200,
+  "no_date": 0,
+  "too_old": 163,
+  "gate1_fail": 29,
+  "gate2_fail": 21,
+  "passed": 21,
+  "gate2_samples": [
+    "Tata Chemicals wins 2026 Global MIKE Award - Manufacturing Today India",
+    "Owens Corning Inc Market Cap – NYSE:OC - TradingView",
+    "Form 4 Owens Corning: Jose Mendez-Andino (EVP, Chief Innovation Officer) For: 15 December - Investin",
+    "Nippon Sheet Glass Company, Limited Estimates – LS:864743 - TradingView",
+    "Guoyuan Securities Upgrades Xinyi Glass to Buy, Adjusts Price Target to HK$9.26 - www.marketscreener"
+  ]
+}
