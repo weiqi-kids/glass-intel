@@ -1,0 +1,16 @@
+{
+  "total_raw": 436,
+  "dup_title": 204,
+  "no_date": 0,
+  "too_old": 174,
+  "gate1_fail": 27,
+  "gate2_fail": 20,
+  "passed": 11,
+  "gate2_samples": [
+    "Tata Chemicals Honoured for Knowledge Excellence at Global MIKE Awards 2026 - Chemical Industry Dige",
+    "Tata Chemicals wins 2026 Global MIKE Award - Manufacturing Today India",
+    "Owens Corning, Mighty Dog roofing, team up to help Columbia Falls veteran with new roof - Hungry Hor",
+    "Owens Corning Inc Market Cap – NYSE:OC - TradingView",
+    "AGC Inc. Market Cap – HAN:SHJ - TradingView"
+  ]
+}

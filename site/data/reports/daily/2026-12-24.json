@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:33:41.469416Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "corning-2026-12-24-003",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Better Dividend Stock: Cummins vs. Owens Corning - TIKR.com",
+      "companies": [
+        "corning",
+        "owens_corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tb0hZYU8wbVQ4MExiSEl1MzM3aDFaWHlaV3o0T1dtSEx0T0xTWXpBV00xN1FrYWMzclAyMG9kaE56cFVQd2tQeU0yMEM5UjJfX2FGZHFNQWFGdGhhZ1RuQUFUUkZVeVBya3FfY180VVFFUkttWFhxT1daRWI?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tata_chemicals-2026-12-24-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tata Chemicals wins 2026 Global MIKE Award for knowledge management and innovation - Indian Chemical News",
+      "companies": [
+        "tata_chemicals"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ050THVoTHkwVjJ1clJJakNWZEh2clZQa0tWQWM5dmU0RVhtTjZVemY0VHRjNmotZTlLMUtEQVhKMkJEaXl1WnNoTTNReDhLeE0wTVNfazJ6VEk5NHZ6SnhGcjZzQ2xqOHFWMnNreXNVcXJFZjBfbFdTNmw3Nnh2d1NtM0ZpRnBZeWZPcjllLVAwNnZ0Z2xxclF1ZV9BaGxfZnZVOVpVaXRVNnMxWEdMcXBHbVZhMmFFdXFNa0d5VFhONm5OUVc2N2Y1RdIB0gFBVV95cUxOdnpwcGVfSUNIZm5PZi1IZFl4bm1WOW9kUS1IaThJOVRJZkZFcVl0ZjBXalhXNDl0aUJMbWNBRGxzNUNDdUE4QlFnb1h3NWgzY0lGN0wxM2pTbWtEaHVCWU9CdW5ZVW1IRzNJQWF3OUU2bkpwOVdHVTVaY1NlVjV6cnF1ZHBuQWMxbnVBbDdJakxoYWhFRWFtaVp4WnhVVVlyaFhmaXBfeE96Q0VUaUktLVBoSHJBNXJaU1N5X2x6QnBENzJlNTdfYkpUdElYLUdhdWc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "corning-2026-12-24-002",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Why Owens Corning (OC) Is Drawing Fresh Attention - Yahoo Finance",
+      "companies": [
+        "corning",
+        "owens_corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2JDelVIbkpxeHoxbU4wcG40UzU1aEZwdHlRRDk3ZUpvVC13NFphZ3VMRmZsdF9tZWtRaDVEcEJNWlQtMXJ4T3VobXFFSElCb3NmZ2JoQjNEX2JVQU5vYkY3UDFybXpSdXM4Z2xwUVd6LWRfZGRvR2xHMy15V2xSRUJYUHpxSUFZdFdJUldwYlFLb0ppWXVKeg?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "first_solar-2026-12-24-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "First Solar, Inc. Tokenized Stock (Coinbase): Funding, Investors, Team and Key Events - CryptoRank",
+      "companies": [
+        "first_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "inventory"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XT0FicXROc2o4WTBRZ0NobThCRHdFejBSLTNfdVB3MmJqRjMzU1NXUlRYR2tCOVZVTGszOTlzRmlYWkVra1dnTlQzYXNWT294VEExRTAzcm9yUFNXVFVvUXpWR3huMUNxSEVVU3JpT01IYnROaWtB?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "inventory": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "corning",
+      "to": "owens_corning",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "inventory",
+        "earnings"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "corning",
+        "count": 2
+      },
+      {
+        "id": "owens_corning",
+        "count": 2
+      },
+      {
+        "id": "tata_chemicals",
+        "count": 1
+      },
+      {
+        "id": "first_solar",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "inventory",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 436,
+    "dup_title": 204,
+    "too_old": 174,
+    "gate1_blocked": 27,
+    "gate2_blocked": 20,
+    "passed": 11,
+    "pass_rate": "4.7%",
+    "gate2_block_rate": "8.6%",
+    "gate2_samples": [
+      "Tata Chemicals Honoured for Knowledge Excellence at Global MIKE Awards 2026 - Chemical Industry Dige",
+      "Tata Chemicals wins 2026 Global MIKE Award - Manufacturing Today India",
+      "Owens Corning, Mighty Dog roofing, team up to help Columbia Falls veteran with new roof - Hungry Hor",
+      "Owens Corning Inc Market Cap – NYSE:OC - TradingView",
+      "AGC Inc. Market Cap – HAN:SHJ - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為康寧、Owens Corning、塔塔化工相關動態：「Better Dividend Stock: Cummins vs. Owens Corning - TIKR.com」。主要關注主題為財報、庫存，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Better Dividend Stock: Cummins vs. Owens Corning - TIKR.com（財報、庫存）",
+        "level": "red"
+      },
+      {
+        "text": "Tata Chemicals wins 2026 Global MIKE Award for knowledge management and innov...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "庫存話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
