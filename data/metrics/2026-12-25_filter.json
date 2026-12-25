@@ -1,0 +1,16 @@
+{
+  "total_raw": 439,
+  "dup_title": 208,
+  "no_date": 0,
+  "too_old": 171,
+  "gate1_fail": 26,
+  "gate2_fail": 24,
+  "passed": 10,
+  "gate2_samples": [
+    "Tata Chemicals Honoured for Knowledge Excellence at Global MIKE Awards 2026 - Chemical Industry Dige",
+    "Compare Tata Chemicals with - Equitymaster",
+    "Tata Chemicals wins 2026 Global MIKE Award - Manufacturing Today India",
+    "Is Owens Corning (OC) A Bargain Based On Cash Flow? - Yahoo Finance",
+    "Owens Corning, Mighty Dog roofing, team up to help Columbia Falls veteran with new roof - Hungry Hor"
+  ]
+}
