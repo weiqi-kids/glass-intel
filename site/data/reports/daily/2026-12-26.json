@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:47:50.387095Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "owens_corning-2026-12-26-001",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "Owens Corning (NYSE:OC) Sets Up for Potential Breakout With Strong Technicals - ChartMill",
+      "companies": [
+        "owens_corning",
+        "corning"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXZYbmhmZGk0a2QwZnRiMGpBdlIyMXZweFZRdGcxT0RfV2ZjcGpmUGZ3ZlVpRUZiSEluZGJ2eFNjQ3MxUGlGWFRJOTNGOVFYMTJiWFh6c24tNnRiaE93NlF6QkRIdXR0dnA4V3FheXI0bTRROF9BWVdwb2xYSUNPbXJMZmExbU1OSVJ3OHhpb3JfX04yN01MX2FuWXlSY0wzemJYZVYtc0tBU0tLRmdpY1hLd0w0QzJGRnNGMUVGQlo3UQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "first_solar-2026-12-26-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tariff-exempt First Solar raises panel prices without plans to add factories - The Cool Down",
+      "companies": [
+        "first_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmRLVTFhTGpSQmdrNzVNRGJFalRDQkRycWR0c2t3NG9rakVXVTRubnFrV3Q3M0tPSnI4R3dwbnhRSXRvOGFxeEtnU0dwU0tMTnhQblM2ck1QT283MkJNLVhSSDQ1M1ZJQ2tkSzBPQ1BXUGN0QVUxLTNHWEdGT01iUmNXdFVpWlFaRmRSNg?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "owens_corning",
+        "count": 1
+      },
+      {
+        "id": "corning",
+        "count": 1
+      },
+      {
+        "id": "first_solar",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 439,
+    "dup_title": 209,
+    "too_old": 177,
+    "gate1_blocked": 23,
+    "gate2_blocked": 21,
+    "passed": 9,
+    "pass_rate": "3.9%",
+    "gate2_block_rate": "9.1%",
+    "gate2_samples": [
+      "Tata Chemicals Honoured for Knowledge Excellence at Global MIKE Awards 2026 - Chemical Industry Dige",
+      "Compare INDO BORAX with Tata Chemicals - Equitymaster",
+      "Compare Tata Chemicals with - Equitymaster",
+      "Owens Corning, Mighty Dog roofing, team up to help Columbia Falls veteran with new roof - Hungry Hor",
+      "Owens Corning Inc Market Cap – NYSE:OC - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為Owens Corning、康寧、First Solar相關動態：「Owens Corning (NYSE:OC) Sets Up for Potential Breakout Wi...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Owens Corning (NYSE:OC) Sets Up for Potential Breakout With Strong Technicals...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Tariff-exempt First Solar raises panel prices without plans to add factories ...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
